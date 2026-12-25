@@ -54,14 +54,17 @@ async function row(d: string) {
   return rows[0];
 }
 
-/** An eligible footballer who is not on day `n` and not near it. */
+/**
+ * An eligible footballer who is on no day of the calendar. Any tier: on some
+ * dates the 30 days use all fifteen of one tier, but never all forty-five.
+ */
 async function another(n: number): Promise<string> {
   const { rows } = await client.query(
     "SELECT player_id FROM puzzles WHERE game = 'chkoun'",
   );
   const used = new Set(rows.map((r) => r.player_id));
-  const free = eligible.find((p) => p.fame?.tier === "B" && !used.has(p.id));
-  expect(free, `a free B footballer for day ${n}`).toBeDefined();
+  const free = eligible.find((p) => !used.has(p.id));
+  expect(free, `a free footballer for day ${n}`).toBeDefined();
   return free!.id;
 }
 
