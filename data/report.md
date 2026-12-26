@@ -1,27 +1,30 @@
-# Nightly pool, 2026-12-25
+# Nightly pool, 2026-12-26
+
+> **Not every source was read tonight.** From the cache: martj42 (read on 2026-12-25). Their values may be out of date.
 
 | Source | Status | Read on | Note |
 | --- | --- | --- | --- |
-| wikidata | fresh | 2026-12-25 |  |
-| infobox-en | fresh | 2026-12-25 |  |
-| infobox-fr | fresh | 2026-12-25 |  |
-| redirects | fresh | 2026-12-25 |  |
-| clubs | fresh | 2026-12-25 |  |
-| commons | fresh | 2026-12-25 |  |
-| squads | fresh | 2026-12-25 |  |
-| squad-links | fresh | 2026-12-25 |  |
-| martj42 | fresh | 2026-12-25 |  |
-| martj42-goals | fresh | 2026-12-25 |  |
+| wikidata | fresh | 2026-12-26 |  |
+| infobox-en | fresh | 2026-12-26 |  |
+| infobox-fr | fresh | 2026-12-26 |  |
+| redirects | fresh | 2026-12-26 |  |
+| clubs | fresh | 2026-12-26 |  |
+| commons | fresh | 2026-12-26 |  |
+| squads | fresh | 2026-12-26 |  |
+| squad-links | fresh | 2026-12-26 |  |
+| martj42 | cached | 2026-12-25 | HTTP 503 from raw.githubusercontent.com |
+| martj42-goals | fresh | 2026-12-26 |  |
 | pageviews | failed | 2026-12-01 | 1 of 4 articles not found (over 10%); counts not used, fame unchanged |
 
-**367 footballers** (248 active, 150 legends, 33 in both), 632 clubs, 113 honours.
+**367 footballers** (247 active, 150 legends, 33 in both), 632 clubs, 113 honours.
 
-In grace (P54): 3
+In grace (P54): 4
 - hatten-baratli (until 2027-02-23)
 - moez-aloulou (until 2027-02-23)
 - mohamed-amine-ben-amor (until 2027-02-23)
+- saddam-ben-aziza (until 2027-02-24)
 
-Active footballers ready to be a daily answer (P27): 120 of 248.
+Active footballers ready to be a daily answer (P27): 120 of 247.
 Of them, ready through caps agreed at band level (D-S2-6): 1.
 Fame tiers among them (D-S2-4; D is never an answer, C only at weekends): A 14, B 20, C 79, D 7, not measured yet 0.
 
@@ -85,9 +88,9 @@ Active footballers who fail exactly one of the fields a puzzle needs: an overrid
 - youssef-mosraty: clubId (low)
 - zied-machmoum: birthPlace (missing)
 
-## Low confidence, review first (596)
+## Low confidence, review first (595)
 
-Fields that two sources could confirm but do not, by footballer: the value, the sources that give it, and why it is low. Club histories are often low on a first build: French club titles often match no known club, so the French career cannot agree with the English one. 151 of the 596 are club histories; the rules are not tuned to hide them.
+Fields that two sources could confirm but do not, by footballer: the value, the sources that give it, and why it is low. Club histories are often low on a first build: French club titles often match no known club, so the French career cannot agree with the English one. 151 of the 595 are club histories; the rules are not tuned to hide them.
 
 - abdallah-amri: caps 0: no senior national row; sources: enwiki
 - abdallah-amri: goals 0: no senior national row; sources: enwiki
@@ -239,7 +242,7 @@ Fields that two sources could confirm but do not, by footballer: the value, the 
 - fahmi-ben-romdhane: clubId esperance-sportive-de-tunis: one undated source; sources: enwiki
 - fahmi-ben-romdhane: history 8 spells: one undated source; sources: enwiki
 - fakhreddine-jaziri: clubId club-africain: one undated source; sources: enwiki
-- … 446 more in data/pool.json
+- … 445 more in data/pool.json
 
 Single-source fields: one source each. The governorate and the birthplace are medium when Wikidata gives a precise place (P36), else low; the Arabic name and the photo stay low until Jalel confirms them. Low: governorate 0, birthPlace 30, nameArabic 346, photo 151.
 
@@ -251,12 +254,11 @@ Each names the source, the infobox field, why it was skipped and the row as writ
 - Néjib Ghommidh (Q2704705): frwiki parcours senior (years): ||{{KSA-d}} [[Al-Ittihad Club|Al-Ittihad]]|
 - Ali Boumnijel (Q354220): frwiki parcours senior (years): ||{{FRA-d}} [[Club sportif Le Thillot|CS Le Thillot]]|
 
-### French spells without a start year, left out beside an English career (6)
+### French spells without a start year, left out beside an English career (5)
 
 - José Clayton (Q1342632): frwiki José Clayton: Moto Club de São Luís (?–1994)
 - Mehdi Ben Slimane (Q1384758): frwiki Mehdi Ben Slimane: Avenir sportif de La Marsa (football) (?–1996)
 - Yassine Meriah (Q19956607): frwiki Yassine Meriah: Association sportive de l'Ariana (football) (?–2013)
-- Chiheb Zoghlami (Q20127327): frwiki Chiheb Zoghlami: Club sportif sfaxien (football) (?–2012)
 - Ferid Chouchane (Q2711426): frwiki Ferid Chouchane: Étoile sportive du Sahel (football) (?–1998)
 - Anis Ayari (Q954283): frwiki Anis Ayari: Stade tunisien (football) (?–2004)
 
@@ -316,7 +318,7 @@ Stale (over 21 days): 133. Unused (our value changed, or no longer in the pool):
 
 ## Photos (P30)
 
-148 of the 151 footballers with a Commons photo have a copy in public/photos/. Tonight: 8 downloaded, 0 waiting for a later night's budget.
+148 of the 151 footballers with a Commons photo have a copy in public/photos/. Tonight: 7 downloaded, 0 waiting for a later night's budget.
 
 ### Not copied (4)
 
@@ -340,12 +342,12 @@ Per Ligue 1 club, how many footballers each decade and line can offer a spin. A 
 - ca-bizertine: 1990s GK 0 DEF 0 MID 1 FWD 0 · 2000s GK 2 DEF 3 MID 2 FWD 0 · 2010s GK 3 DEF 10 MID 7 FWD 4 · 2020s GK 3 DEF 6 MID 3 FWD 3
 - club-africain: 1990s GK 0 DEF 3 MID 2 FWD 5 · 2000s GK 3 DEF 6 MID 1 FWD 6 · 2010s GK 6 DEF 17 MID 18 FWD 7 · 2020s GK 5 DEF 16 MID 16 FWD 13
 - cs-hammam-lif: 1990s GK 0 DEF 0 MID 1 FWD 0 · 2000s GK 0 DEF 1 MID 1 FWD 0 · 2010s GK 0 DEF 4 MID 6 FWD 3 · 2020s GK 1 DEF 1 MID 3 FWD 1
-- cs-sfaxien: 1990s GK 0 DEF 2 MID 1 FWD 0 · 2000s GK 0 DEF 4 MID 3 FWD 0 · 2010s GK 5 DEF 14 MID 13 FWD 9 · 2020s GK 4 DEF 16 MID 8 FWD 5
+- cs-sfaxien: 1990s GK 0 DEF 2 MID 1 FWD 0 · 2000s GK 0 DEF 4 MID 3 FWD 0 · 2010s GK 5 DEF 14 MID 13 FWD 10 · 2020s GK 4 DEF 16 MID 8 FWD 5
 - es-hammam-sousse: 1990s GK 0 DEF 0 MID 0 FWD 0 · 2000s GK 0 DEF 0 MID 0 FWD 0 · 2010s GK 1 DEF 2 MID 1 FWD 2 · 2020s GK 0 DEF 2 MID 2 FWD 2
 - es-zarzis: 1990s GK 0 DEF 0 MID 0 FWD 0 · 2000s GK 0 DEF 0 MID 0 FWD 1 · 2010s GK 1 DEF 1 MID 3 FWD 0 · 2020s GK 1 DEF 2 MID 2 FWD 1
 - esperance-sportive-de-tunis: 1990s GK 1 DEF 7 MID 5 FWD 5 · 2000s GK 3 DEF 7 MID 8 FWD 8 · 2010s GK 2 DEF 14 MID 19 FWD 11 · 2020s GK 5 DEF 22 MID 18 FWD 14
 - etoile-sportive-de-metlaoui: 1990s GK 0 DEF 0 MID 0 FWD 0 · 2000s GK 0 DEF 0 MID 0 FWD 0 · 2010s GK 3 DEF 3 MID 1 FWD 3 · 2020s GK 3 DEF 3 MID 4 FWD 2
-- etoile-sportive-du-sahel: 1990s GK 0 DEF 2 MID 3 FWD 3 · 2000s GK 0 DEF 6 MID 4 FWD 8 · 2010s GK 1 DEF 11 MID 11 FWD 10 · 2020s GK 2 DEF 13 MID 12 FWD 8
+- etoile-sportive-du-sahel: 1990s GK 0 DEF 2 MID 3 FWD 3 · 2000s GK 0 DEF 6 MID 4 FWD 8 · 2010s GK 1 DEF 10 MID 11 FWD 10 · 2020s GK 2 DEF 12 MID 12 FWD 8
 - jeunesse-sportive-d-el-omrane: 1990s GK 0 DEF 0 MID 0 FWD 0 · 2000s GK 0 DEF 0 MID 0 FWD 0 · 2010s GK 0 DEF 0 MID 0 FWD 0 · 2020s GK 0 DEF 0 MID 2 FWD 1
 - olympique-beja: 1990s GK 0 DEF 0 MID 1 FWD 0 · 2000s GK 0 DEF 0 MID 1 FWD 0 · 2010s GK 1 DEF 4 MID 1 FWD 3 · 2020s GK 4 DEF 4 MID 9 FWD 3
 - ps-sakiet-eddaier: 1990s GK 0 DEF 0 MID 0 FWD 0 · 2000s GK 0 DEF 0 MID 0 FWD 0 · 2010s GK 0 DEF 0 MID 0 FWD 0 · 2020s GK 0 DEF 0 MID 0 FWD 0
@@ -396,7 +398,7 @@ None.
 | French name | 367 of 367 | 100% |
 | Photo | 151 of 367 | 41% |
 | Governorate or born abroad | 305 of 367 | 83% |
-| Current club | 249 of 367 | 68% |
+| Current club | 248 of 367 | 68% |
 | Caps with an as-of date | 174 of 367 | 47% |
 | Three or more career spells | 312 of 367 | 85% |
 | Detailed position | 358 of 367 | 98% |
@@ -411,7 +413,7 @@ None means the field has no value to rate (for example no current club).
 | --- | --- | --- | --- | --- |
 | caps | 46 | 160 | 161 | 0 |
 | goals | 66 | 152 | 149 | 0 |
-| clubId | 132 | 39 | 80 | 116 |
+| clubId | 132 | 39 | 79 | 117 |
 | birthDate | 340 | 14 | 13 | 0 |
 | position | 302 | 45 | 20 | 0 |
 | positionDetail | 302 | 45 | 11 | 9 |
@@ -424,25 +426,21 @@ None means the field has no value to rate (for example no current club).
 
 ## Changes since the previous pool
 
-368 footballers before, 367 now. Shrink guard passed (it refuses a loss of more than a tenth).
+367 footballers before, 367 now. Shrink guard passed (it refuses a loss of more than a tenth).
 
-250 active footballers before, 248 now; 3 lost their club. Active guard passed (it refuses a loss of more than 5% of the actives, or more than 10 clubs becoming none; P59).
+248 active footballers before, 247 now; 1 lost their club. Active guard passed (it refuses a loss of more than 5% of the actives, or more than 10 clubs becoming none; P59).
 
-## Club changes, review each (5)
+## Club changes, review each (1)
 
-- hatten-baratli: CA Bizertine → none
-- moez-aloulou: That Ras Club → none
-- mohamed-amine-ben-amor: Jeunesse sportive d'El Omrane → none
-- omar-jebali: IK Start → Moss FK
-- slim-bouaskar: as-roma → A.S. Roma Primavera
+- saddam-ben-aziza: Étoile Sportive du Sahel → none
 
 ## Other changes
 
-- Added (1): chiheb-jebali
-- Removed (2): aymen-belaid, hamza-lahmar
-- Caps or goals changed: 18. Other fields changed: 262.
+- Added (0): none
+- Removed (0): none
+- Caps or goals changed: 0. Other fields changed: 7.
 
-## Flags (341)
+## Flags (339)
 
 ### birthdate-january-first (5)
 
@@ -524,7 +522,7 @@ None means the field has no value to rate (for example no current club).
 - Amanallah Memmiche (Q126231513): frwiki as of 2026-09-06; Tunisia has played 4 matches since
 - Faissal Mannai (Q127603168): frwiki as of 2026-04-02; Tunisia has played 9 matches since
 - Mahmoud Ghorbel (Q130241890): frwiki as of 2026-07-31; Tunisia has played 4 matches since
-- Haythem Jouini (Q13418128): frwiki as of 2025-12-18; Tunisia has played 15 matches since
+- Haythem Jouini (Q13418128): frwiki as of 2025-12-25; Tunisia has played 14 matches since
 - Haykeul Chikhaoui (Q18002271): frwiki as of 2026-08-26; Tunisia has played 4 matches since
 - Dylan Bronn (Q26405549): frwiki as of 2026-06-21; Tunisia has played 5 matches since
 - Bassem Srarfi (Q28655133): frwiki as of 2026-07-18; Tunisia has played 4 matches since
@@ -560,7 +558,7 @@ None means the field has no value to rate (for example no current club).
 - Néjib Ghommidh (Q2704705): frwiki parcours senior (years): ||{{KSA-d}} [[Al-Ittihad Club|Al-Ittihad]]|
 - Ali Boumnijel (Q354220): frwiki parcours senior (years): ||{{FRA-d}} [[Club sportif Le Thillot|CS Le Thillot]]|
 
-### club-not-on-squad-list (39)
+### club-not-on-squad-list (38)
 
 - Abdel Medioub (Q100252023): enwiki-squad Club Africain (2026-09-27) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain
 - Fahmi Ben Romdhane (Q100626510): frwiki-squad Espérance sportive de Tunis (football) (2026-07-01) does not list him at Espérance Sportive de Tunis
@@ -574,7 +572,6 @@ None means the field has no value to rate (for example no current club).
 - Elyas Bouzaiene (Q113272697): frwiki-squad Espérance sportive de Tunis (football) (2026-07-01) does not list him at Espérance Sportive de Tunis
 - Chaïm El Djebali (Q113955868): enwiki-squad US Monastir (football) (2026-09-15) does not list him at US Monastir
 - Malek Mehri (Q115747976): enwiki-squad US Monastir (football) (2026-09-15) does not list him at US Monastir
-- Saddam Ben Aziza (Q11891887): enwiki-squad Étoile Sportive du Sahel (2026-09-15) and frwiki-squad Étoile sportive du Sahel (football) (2026-07-01) does not list him at Étoile Sportive du Sahel
 - Mohamed Amine Ben Amor (Q123336254): enwiki-squad JS El Omrane (2026-09-27) does not list him at Jeunesse sportive d'El Omrane
 - Mahmoud Ghorbel (Q130241890): enwiki-squad US Monastir (football) (2026-09-15) does not list him at US Monastir
 - Koussay Maacha (Q133130622): enwiki-squad AS Marsa (2026-09-15) does not list him at AS Marsa
@@ -670,12 +667,11 @@ None means the field has no value to rate (for example no current club).
 - Mohamed Amine Meskini (Q58469424): frwiki: Al Watan SC
 - Afif Jebali (Q65127449): frwiki: Al-Butnan FC
 
-### fr-undated-spell (6)
+### fr-undated-spell (5)
 
 - José Clayton (Q1342632): frwiki José Clayton: Moto Club de São Luís (?–1994)
 - Mehdi Ben Slimane (Q1384758): frwiki Mehdi Ben Slimane: Avenir sportif de La Marsa (football) (?–1996)
 - Yassine Meriah (Q19956607): frwiki Yassine Meriah: Association sportive de l'Ariana (football) (?–2013)
-- Chiheb Zoghlami (Q20127327): frwiki Chiheb Zoghlami: Club sportif sfaxien (football) (?–2012)
 - Ferid Chouchane (Q2711426): frwiki Ferid Chouchane: Étoile sportive du Sahel (football) (?–1998)
 - Anis Ayari (Q954283): frwiki Anis Ayari: Stade tunisien (football) (?–2004)
 
