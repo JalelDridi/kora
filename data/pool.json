@@ -5508,7 +5508,7 @@
       "clubId": "ogc-nice",
       "caps": 49,
       "goals": 7,
-      "capsAsOf": "2026-12-18",
+      "capsAsOf": "2026-12-25",
       "history": [
         {
           "clubId": "sfax-railways-sports",
@@ -5551,7 +5551,7 @@
           "clubName": "Club Africain",
           "from": 2016,
           "to": 2019,
-          "apps": 85,
+          "apps": 86,
           "goals": 10,
           "loan": false
         },
@@ -5682,7 +5682,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-31",
-          "asOf": "2026-12-18",
+          "asOf": "2026-12-25",
           "ref": "Ali Abdi",
           "confidence": "high",
           "agreeing": [
@@ -5693,8 +5693,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-18",
+          "retrievedAt": "2026-12-26",
+          "asOf": "2026-12-25",
           "ref": "Ali Abdi",
           "confidence": "medium",
           "agreeing": [
@@ -5704,8 +5704,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-18",
+          "retrievedAt": "2026-12-26",
+          "asOf": "2026-12-25",
           "ref": "Ali Abdi",
           "confidence": "high",
           "agreeing": [
@@ -5717,7 +5717,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-18",
+          "asOf": "2026-12-25",
           "ref": "Ali Abdi",
           "confidence": "high",
           "agreeing": [
@@ -7930,7 +7930,7 @@
       "clubId": "fc-nantes",
       "caps": 6,
       "goals": 0,
-      "capsAsOf": "2026-11-29",
+      "capsAsOf": "2026-12-25",
       "history": [
         {
           "clubId": "paris-13-atletico",
@@ -7946,7 +7946,7 @@
           "clubName": "FC Chambly",
           "from": 2022,
           "to": 2023,
-          "apps": 30,
+          "apps": 32,
           "goals": 3,
           "loan": false
         },
@@ -8067,7 +8067,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-11-29",
+          "asOf": "2026-12-25",
           "ref": "Amin Cherni",
           "confidence": "high",
           "agreeing": [
@@ -8077,8 +8077,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-11-29",
+          "retrievedAt": "2026-12-26",
+          "asOf": "2026-12-25",
           "ref": "Amin Cherni",
           "confidence": "medium",
           "agreeing": [
@@ -8088,8 +8088,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-11-29",
+          "retrievedAt": "2026-12-26",
+          "asOf": "2026-12-25",
           "ref": "Amin Cherni",
           "confidence": "medium",
           "agreeing": [
@@ -8100,7 +8100,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-11-29",
+          "asOf": "2026-12-25",
           "ref": "Amin Cherni",
           "confidence": "medium",
           "agreeing": [
@@ -17409,6 +17409,15 @@
       "capsAsOf": null,
       "history": [
         {
+          "clubId": "cs-sfaxien",
+          "clubName": "CS Sfaxien",
+          "from": 2011,
+          "to": 2012,
+          "apps": 8,
+          "goals": 0,
+          "loan": false
+        },
+        {
           "clubId": "stade-gabesien",
           "clubName": "Stade Gabèsien",
           "from": 2012,
@@ -17633,7 +17642,7 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-10-04",
+          "retrievedAt": "2026-12-26",
           "asOf": "2026-08-04",
           "ref": "Chiheb Zoghlami",
           "confidence": "medium",
@@ -21883,8 +21892,8 @@
           "clubName": "Al-Ain FC",
           "from": 2026,
           "to": null,
-          "apps": 11,
-          "goals": 3,
+          "apps": 12,
+          "goals": 5,
           "loan": false
         }
       ],
@@ -21966,7 +21975,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-19",
+          "asOf": "2026-12-25",
           "ref": "Fedi Ben Choug",
           "confidence": "medium",
           "agreeing": [
@@ -21976,8 +21985,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-19",
+          "retrievedAt": "2026-12-26",
+          "asOf": "2026-12-25",
           "ref": "Fedi Ben Choug",
           "confidence": "medium",
           "agreeing": [
@@ -28820,7 +28829,7 @@
       "clubId": "al-quwa-al-jawiya",
       "caps": 15,
       "goals": 2,
-      "capsAsOf": "2025-12-18",
+      "capsAsOf": "2025-12-25",
       "history": [
         {
           "clubId": "esperance-sportive-de-tunis",
@@ -28899,7 +28908,7 @@
           "clubName": "Al-Quwa Al-Jawiya",
           "from": 2025,
           "to": null,
-          "apps": 48,
+          "apps": 49,
           "goals": 11,
           "loan": false
         }
@@ -29003,7 +29012,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2025-12-18",
+          "asOf": "2025-12-25",
           "ref": "Haythem Jouini",
           "confidence": "high",
           "agreeing": [
@@ -29013,36 +29022,36 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2025-12-18",
+          "retrievedAt": "2026-12-26",
+          "asOf": "2025-12-25",
           "ref": "Haythem Jouini",
           "confidence": "low",
           "agreeing": [
             "frwiki"
           ],
-          "confidenceNote": "one source, as of 2025-12-18"
+          "confidenceNote": "one source, as of 2025-12-25"
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2025-12-18",
+          "retrievedAt": "2026-12-26",
+          "asOf": "2025-12-25",
           "ref": "Haythem Jouini",
           "confidence": "low",
           "agreeing": [
             "frwiki"
           ],
-          "confidenceNote": "one source, as of 2025-12-18"
+          "confidenceNote": "one source, as of 2025-12-25"
         },
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2025-12-18",
+          "asOf": "2025-12-25",
           "ref": "Haythem Jouini",
           "confidence": "low",
           "agreeing": [
             "frwiki"
           ],
-          "confidenceNote": "one source, as of 2025-12-18"
+          "confidenceNote": "one source, as of 2025-12-25"
         },
         "photo": {
           "source": "commons",
@@ -42693,7 +42702,7 @@
         },
         "photo": {
           "source": "commons",
-          "retrievedAt": "2026-12-25",
+          "retrievedAt": "2026-12-26",
           "ref": "File:Wiki medi nafti presentación.webp",
           "confidence": "low",
           "agreeing": [
@@ -46143,7 +46152,7 @@
           "clubName": "Al Watan SC",
           "from": 2025,
           "to": null,
-          "apps": 22,
+          "apps": 23,
           "goals": 0,
           "loan": false
         }
@@ -46256,8 +46265,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-18",
+          "retrievedAt": "2026-12-26",
+          "asOf": "2026-12-25",
           "ref": "Mohamed Amine Meskini",
           "confidence": "medium",
           "agreeing": [
@@ -62399,7 +62408,7 @@
       "birthPlace": "Akouda",
       "birthCountry": "TN",
       "governorate": "sousse",
-      "clubId": "etoile-sportive-du-sahel",
+      "clubId": null,
       "caps": 0,
       "goals": 0,
       "capsAsOf": null,
@@ -62423,8 +62432,8 @@
           "loan": false
         },
         {
-          "clubId": "etoile-sportive-du-sahel",
-          "clubName": "Étoile Sportive du Sahel",
+          "clubId": null,
+          "clubName": "Étoile Sportive du Sahel (Football)",
           "from": 2014,
           "to": 2016,
           "apps": 17,
@@ -62459,12 +62468,12 @@
           "loan": false
         },
         {
-          "clubId": "etoile-sportive-du-sahel",
-          "clubName": "Étoile Sportive du Sahel",
+          "clubId": null,
+          "clubName": "Étoile Sportive du Sahel (Football)",
           "from": 2018,
-          "to": null,
-          "apps": 46,
-          "goals": 1,
+          "to": 2022,
+          "apps": 58,
+          "goals": 2,
           "loan": false
         }
       ],
@@ -62475,8 +62484,9 @@
         "ar": "صدام بن عزيزة"
       },
       "pools": {
-        "active": true,
-        "legend": false
+        "active": false,
+        "legend": false,
+        "graceUntil": "2027-02-24"
       },
       "provenance": {
         "nameLatin": {
@@ -62549,19 +62559,9 @@
           ],
           "confidenceNote": "one source, precise (P36)"
         },
-        "clubId": {
-          "source": "enwiki",
-          "retrievedAt": "2026-10-04",
-          "ref": "Saddam Ben Aziza",
-          "confidence": "low",
-          "agreeing": [
-            "enwiki"
-          ],
-          "confidenceNote": "one undated source"
-        },
         "history": {
           "source": "enwiki",
-          "retrievedAt": "2026-10-04",
+          "retrievedAt": "2026-12-26",
           "ref": "Saddam Ben Aziza",
           "confidence": "low",
           "agreeing": [
@@ -83921,7 +83921,7 @@
     {
       "subject": "Q13418128",
       "kind": "caps-maybe-stale",
-      "detail": "frwiki as of 2025-12-18; Tunisia has played 15 matches since"
+      "detail": "frwiki as of 2025-12-25; Tunisia has played 14 matches since"
     },
     {
       "subject": "Q18002271",
@@ -84107,11 +84107,6 @@
       "subject": "Q115747976",
       "kind": "club-not-on-squad-list",
       "detail": "enwiki-squad US Monastir (football) (2026-09-15) does not list him at US Monastir"
-    },
-    {
-      "subject": "Q11891887",
-      "kind": "club-not-on-squad-list",
-      "detail": "enwiki-squad Étoile Sportive du Sahel (2026-09-15) and frwiki-squad Étoile sportive du Sahel (football) (2026-07-01) does not list him at Étoile Sportive du Sahel"
     },
     {
       "subject": "Q123336254",
@@ -84522,11 +84517,6 @@
       "subject": "Q19956607",
       "kind": "fr-undated-spell",
       "detail": "frwiki Yassine Meriah: Association sportive de l'Ariana (football) (?–2013)"
-    },
-    {
-      "subject": "Q20127327",
-      "kind": "fr-undated-spell",
-      "detail": "frwiki Chiheb Zoghlami: Club sportif sfaxien (football) (?–2012)"
     },
     {
       "subject": "Q2711426",
