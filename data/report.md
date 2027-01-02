@@ -1,22 +1,20 @@
-# Nightly pool, 2026-12-26
-
-> **Not every source was read tonight.** From the cache: martj42 (read on 2026-12-25). Their values may be out of date.
+# Nightly pool, 2027-01-02
 
 | Source | Status | Read on | Note |
 | --- | --- | --- | --- |
-| wikidata | fresh | 2026-12-26 |  |
-| infobox-en | fresh | 2026-12-26 |  |
-| infobox-fr | fresh | 2026-12-26 |  |
-| redirects | fresh | 2026-12-26 |  |
-| clubs | fresh | 2026-12-26 |  |
-| commons | fresh | 2026-12-26 |  |
-| squads | fresh | 2026-12-26 |  |
-| squad-links | fresh | 2026-12-26 |  |
-| martj42 | cached | 2026-12-25 | HTTP 503 from raw.githubusercontent.com |
-| martj42-goals | fresh | 2026-12-26 |  |
-| pageviews | failed | 2026-12-01 | 1 of 4 articles not found (over 10%); counts not used, fame unchanged |
+| wikidata | fresh | 2027-01-02 |  |
+| infobox-en | fresh | 2027-01-02 |  |
+| infobox-fr | fresh | 2027-01-02 |  |
+| redirects | fresh | 2027-01-02 |  |
+| clubs | fresh | 2027-01-02 |  |
+| commons | fresh | 2027-01-02 |  |
+| squads | fresh | 2027-01-02 |  |
+| squad-links | fresh | 2027-01-02 |  |
+| martj42 | fresh | 2027-01-02 |  |
+| martj42-goals | fresh | 2027-01-02 |  |
+| pageviews | fresh | 2027-01-02 | 0 of 0 articles read; 0 active footballers not measured yet |
 
-**367 footballers** (247 active, 150 legends, 33 in both), 632 clubs, 113 honours.
+**368 footballers** (248 active, 150 legends, 33 in both), 632 clubs, 113 honours.
 
 In grace (P54): 4
 - hatten-baratli (until 2027-02-23)
@@ -24,11 +22,11 @@ In grace (P54): 4
 - mohamed-amine-ben-amor (until 2027-02-23)
 - saddam-ben-aziza (until 2027-02-24)
 
-Active footballers ready to be a daily answer (P27): 120 of 247.
+Active footballers ready to be a daily answer (P27): 120 of 248.
 Of them, ready through caps agreed at band level (D-S2-6): 1.
-Fame tiers among them (D-S2-4; D is never an answer, C only at weekends): A 14, B 20, C 79, D 7, not measured yet 0.
+Fame tiers among them (D-S2-4; D is never an answer, C only at weekends): A 8, B 26, C 79, D 7, not measured yet 0.
 
-### One field away from a daily answer (55)
+### One field away from a daily answer (56)
 
 Active footballers who fail exactly one of the fields a puzzle needs: an override, or a local star tag for fame, can bring each in.
 
@@ -48,6 +46,7 @@ Active footballers who fail exactly one of the fields a puzzle needs: an overrid
 - ayoub-tlili: birthPlace (missing)
 - bilel-ben-messaoud: clubId (low)
 - chiheb-jebali: birthPlace (low)
+- elies-araar-fernandez: caps (low)
 - fakhreddine-jaziri: clubId (low)
 - foued-khraifi: clubId (low)
 - ghaith-yeferni: birthPlace (low)
@@ -57,12 +56,12 @@ Active footballers who fail exactly one of the fields a puzzle needs: an overrid
 - haythem-jouini: caps (low)
 - houssem-ben-ali: position (low)
 - jassem-hamdouni: birthPlace (missing)
+- karim-laribi: clubId (low)
 - khaled-ayari: clubId (low)
 - maher-ben-sghaier: birthPlace (missing)
 - malek-mehri: caps (low)
 - maroine-mihoubi: clubId (low)
 - mehdi-ben-mrad: birthPlace (missing)
-- moez-haj-ali: birthPlace (missing)
 - mohamed-ali-amri: birthPlace (missing)
 - mohamed-ali-yacoubi: caps (low)
 - mohamed-amine-meskini: clubId (low)
@@ -74,7 +73,6 @@ Active footballers who fail exactly one of the fields a puzzle needs: an overrid
 - mouez-hassen: clubId (low)
 - najib-gandi: clubId (low)
 - raed-bouchniba: caps (low)
-- raed-fedaa: position (low)
 - rafik-boujedra: clubId (low)
 - raki-aouani: birthPlace (low)
 - sabri-ben-hessen: caps (low)
@@ -84,13 +82,14 @@ Active footballers who fail exactly one of the fields a puzzle needs: an overrid
 - seifeddine-charfi: birthPlace (missing)
 - slim-rebai: clubId (low)
 - thameur-salhi: position (low)
+- yassine-boufalgha: caps (low)
 - yassine-chamakhi: caps (low)
 - youssef-mosraty: clubId (low)
 - zied-machmoum: birthPlace (missing)
 
-## Low confidence, review first (595)
+## Low confidence, review first (601)
 
-Fields that two sources could confirm but do not, by footballer: the value, the sources that give it, and why it is low. Club histories are often low on a first build: French club titles often match no known club, so the French career cannot agree with the English one. 151 of the 595 are club histories; the rules are not tuned to hide them.
+Fields that two sources could confirm but do not, by footballer: the value, the sources that give it, and why it is low. Club histories are often low on a first build: French club titles often match no known club, so the French career cannot agree with the English one. 153 of the 601 are club histories; the rules are not tuned to hide them.
 
 - abdallah-amri: caps 0: no senior national row; sources: enwiki
 - abdallah-amri: goals 0: no senior national row; sources: enwiki
@@ -226,6 +225,10 @@ Fields that two sources could confirm but do not, by footballer: the value, the 
 - dhiaeddine-jouini: caps 0: no senior national row; sources: enwiki
 - dhiaeddine-jouini: goals 0: no senior national row; sources: enwiki
 - dhiaeddine-jouini: history 5 spells: one undated source; sources: enwiki
+- elies-araar-fernandez: caps 0: no senior national row; sources: enwiki
+- elies-araar-fernandez: goals 0: no senior national row; sources: enwiki
+- elies-araar-fernandez: history 2 spells: one undated source; sources: enwiki
+- elies-araar-fernandez: nameLatin Elies Araar Fernandez: enwiki Elies Araar (undated) differs; sources: wikidata
 - elyes-jlassi: caps 1 (as of 2025-07-01): one source, as of 2025-07-01; sources: frwiki
 - elyes-jlassi: goals 0: one source, as of 2025-07-01; sources: frwiki
 - elyes-jlassi: clubId stade-tunisien: one source, as of 2025-07-01; sources: frwiki
@@ -238,13 +241,9 @@ Fields that two sources could confirm but do not, by footballer: the value, the 
 - ezzedine-chakroun: caps 40 (as of 2018-01-26): Tunisia played 39 matches in his national years; sources: frwiki, wikidata
 - ezzedine-chakroun: position forward: one source; sources: wikidata
 - fahmi-ben-romdhane: caps 0: no senior national row; sources: enwiki
-- fahmi-ben-romdhane: goals 0: no senior national row; sources: enwiki
-- fahmi-ben-romdhane: clubId esperance-sportive-de-tunis: one undated source; sources: enwiki
-- fahmi-ben-romdhane: history 8 spells: one undated source; sources: enwiki
-- fakhreddine-jaziri: clubId club-africain: one undated source; sources: enwiki
-- … 445 more in data/pool.json
+- … 451 more in data/pool.json
 
-Single-source fields: one source each. The governorate and the birthplace are medium when Wikidata gives a precise place (P36), else low; the Arabic name and the photo stay low until Jalel confirms them. Low: governorate 0, birthPlace 30, nameArabic 346, photo 151.
+Single-source fields: one source each. The governorate and the birthplace are medium when Wikidata gives a precise place (P36), else low; the Arabic name and the photo stay low until Jalel confirms them. Low: governorate 0, birthPlace 31, nameArabic 346, photo 151.
 
 ### Rows the infobox parsers skipped (3)
 
@@ -271,7 +270,7 @@ Each list read tonight, by its own date or season (never the page edit). Only a 
 | Tunisia national football team (national table) | en | 2026-11-17 | current | 27 | 26 |
 | Espérance Sportive de Tunis | en | none | undated | 31 | 0 |
 | Étoile Sportive du Sahel | en | 2026-09-15 | current | 21 | 5 |
-| Club Africain | en | 2026-09-27 | current | 20 | 7 |
+| Club Africain | en | 2026-12-26 | current | 20 | 7 |
 | CA Bizertin | en | 2025-01-13 | stale | 19 | 0 |
 | CS Sfaxien | en | 2026-09-15 | current | 30 | 7 |
 | ES Zarzis | en | 2026-09-22 | current | 19 | 2 |
@@ -298,11 +297,11 @@ Each list read tonight, by its own date or season (never the page edit). Only a 
 | Olympique de Béja (football) | fr | none | none | 0 | 0 |
 | Stade tunisien (football) | fr | none | none | 0 | 0 |
 | Union sportive monastirienne (football) | fr | none | none | 0 | 0 |
-| Espérance sportive de Tunis (football) | fr | 2026-2027 | current | 24 | 16 |
+| Espérance sportive de Tunis (football) | fr | 2026-2027 | current | 24 | 17 |
 | Jeunesse sportive d'El Omrane | fr | none | none | 0 | 0 |
 | Progrès sportif de Sakiet Eddaïer | fr | none | none | 0 | 0 |
 
-Club: a squad list agrees with 65 footballers' club and differs for 0 (flag club-squad-list-differs). Caps: the national table agrees with 21 and differs for 4.
+Club: a squad list agrees with 66 footballers' club and differs for 0 (flag club-squad-list-differs). Caps: the national table agrees with 21 and differs for 4.
 
 - Stale, no vote (5): en:CA Bizertin (2025-01-13), en:US Ben Guerdane (2025-01-13), fr:Club sportif sfaxien (football) (2024-2025), fr:Union sportive de Ben Guerdane (2024-2025), fr:Avenir sportif de La Marsa (football) (2025-2026)
 - Undated, no vote (1): en:Espérance Sportive de Tunis
@@ -345,7 +344,7 @@ Per Ligue 1 club, how many footballers each decade and line can offer a spin. A 
 - cs-sfaxien: 1990s GK 0 DEF 2 MID 1 FWD 0 · 2000s GK 0 DEF 4 MID 3 FWD 0 · 2010s GK 5 DEF 14 MID 13 FWD 10 · 2020s GK 4 DEF 16 MID 8 FWD 5
 - es-hammam-sousse: 1990s GK 0 DEF 0 MID 0 FWD 0 · 2000s GK 0 DEF 0 MID 0 FWD 0 · 2010s GK 1 DEF 2 MID 1 FWD 2 · 2020s GK 0 DEF 2 MID 2 FWD 2
 - es-zarzis: 1990s GK 0 DEF 0 MID 0 FWD 0 · 2000s GK 0 DEF 0 MID 0 FWD 1 · 2010s GK 1 DEF 1 MID 3 FWD 0 · 2020s GK 1 DEF 2 MID 2 FWD 1
-- esperance-sportive-de-tunis: 1990s GK 1 DEF 7 MID 5 FWD 5 · 2000s GK 3 DEF 7 MID 8 FWD 8 · 2010s GK 2 DEF 14 MID 19 FWD 11 · 2020s GK 5 DEF 22 MID 18 FWD 14
+- esperance-sportive-de-tunis: 1990s GK 1 DEF 7 MID 5 FWD 5 · 2000s GK 3 DEF 7 MID 8 FWD 8 · 2010s GK 2 DEF 14 MID 19 FWD 11 · 2020s GK 5 DEF 23 MID 18 FWD 14
 - etoile-sportive-de-metlaoui: 1990s GK 0 DEF 0 MID 0 FWD 0 · 2000s GK 0 DEF 0 MID 0 FWD 0 · 2010s GK 3 DEF 3 MID 1 FWD 3 · 2020s GK 3 DEF 3 MID 4 FWD 2
 - etoile-sportive-du-sahel: 1990s GK 0 DEF 2 MID 3 FWD 3 · 2000s GK 0 DEF 6 MID 4 FWD 8 · 2010s GK 1 DEF 10 MID 11 FWD 10 · 2020s GK 2 DEF 12 MID 12 FWD 8
 - jeunesse-sportive-d-el-omrane: 1990s GK 0 DEF 0 MID 0 FWD 0 · 2000s GK 0 DEF 0 MID 0 FWD 0 · 2010s GK 0 DEF 0 MID 0 FWD 0 · 2020s GK 0 DEF 0 MID 2 FWD 1
@@ -367,7 +366,7 @@ Per Ligue 1 club, how many footballers each decade and line can offer a spin. A 
 
 - Ahmed Jaouachi (Q2435816): birthplace-country-only: born in Tunisia, town unknown; governorate-unresolved: Tunisia; caps-unknown: Wikidata lists him in the senior team, but no source gives his caps or goals
 - Ahmed Guilouzi (Q2827564): caps-unknown: Wikidata lists him in the senior team, but no source gives his caps or goals
-- Salema Kasdaoui (Q3041292): club-not-on-squad-list: enwiki-squad Club Africain (2026-09-27) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain; caps-row-skipped: frwiki sélection nationale (years): |date de mise à jour = {{date|9 juillet 2026}}
+- Salema Kasdaoui (Q3041292): club-not-on-squad-list: enwiki-squad Club Africain (2026-12-26) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain; caps-row-skipped: frwiki sélection nationale (years): |date de mise à jour = {{date|9 juillet 2026}}
 - Helmi Loussaief (Q3129932): caps-unknown: Wikidata lists him in the senior team, but no source gives his caps or goals
 - Maher Magri (Q6733827): caps-unknown: Wikidata lists him in the senior team, but no source gives his caps or goals
 - Ouissem Belgacem (Q106774727): caps-unknown: no source gives his Tunisia caps or goals
@@ -394,16 +393,16 @@ None.
 
 | Field | Footballers | Share |
 | --- | --- | --- |
-| Arabic name | 346 of 367 | 94% |
-| French name | 367 of 367 | 100% |
-| Photo | 151 of 367 | 41% |
-| Governorate or born abroad | 305 of 367 | 83% |
-| Current club | 248 of 367 | 68% |
-| Caps with an as-of date | 174 of 367 | 47% |
-| Three or more career spells | 312 of 367 | 85% |
-| Detailed position | 358 of 367 | 98% |
-| English article | 318 of 367 | 87% |
-| French article | 301 of 367 | 82% |
+| Arabic name | 346 of 368 | 94% |
+| French name | 368 of 368 | 100% |
+| Photo | 151 of 368 | 41% |
+| Governorate or born abroad | 307 of 368 | 83% |
+| Current club | 249 of 368 | 68% |
+| Caps with an as-of date | 174 of 368 | 47% |
+| Three or more career spells | 312 of 368 | 85% |
+| Detailed position | 359 of 368 | 98% |
+| English article | 320 of 368 | 87% |
+| French article | 301 of 368 | 82% |
 
 ## Confidence
 
@@ -411,36 +410,37 @@ None means the field has no value to rate (for example no current club).
 
 | Field | High | Medium | Low | None |
 | --- | --- | --- | --- | --- |
-| caps | 46 | 160 | 161 | 0 |
-| goals | 66 | 152 | 149 | 0 |
-| clubId | 132 | 39 | 79 | 117 |
-| birthDate | 340 | 14 | 13 | 0 |
-| position | 302 | 45 | 20 | 0 |
-| positionDetail | 302 | 45 | 11 | 9 |
-| history | 113 | 102 | 151 | 1 |
-| nameLatin | 336 | 20 | 11 | 0 |
-| governorate | 8 | 206 | 0 | 153 |
-| birthPlace | 1 | 303 | 30 | 33 |
-| nameArabic | 0 | 0 | 346 | 21 |
-| photo | 0 | 0 | 151 | 216 |
+| caps | 46 | 160 | 162 | 0 |
+| goals | 66 | 152 | 150 | 0 |
+| clubId | 133 | 38 | 80 | 117 |
+| birthDate | 341 | 14 | 13 | 0 |
+| position | 303 | 45 | 20 | 0 |
+| positionDetail | 303 | 45 | 11 | 9 |
+| history | 112 | 102 | 153 | 1 |
+| nameLatin | 335 | 21 | 12 | 0 |
+| governorate | 8 | 207 | 0 | 153 |
+| birthPlace | 1 | 305 | 31 | 31 |
+| nameArabic | 0 | 0 | 346 | 22 |
+| photo | 0 | 0 | 151 | 217 |
 
 ## Changes since the previous pool
 
-367 footballers before, 367 now. Shrink guard passed (it refuses a loss of more than a tenth).
+367 footballers before, 368 now. Shrink guard passed (it refuses a loss of more than a tenth).
 
-248 active footballers before, 247 now; 1 lost their club. Active guard passed (it refuses a loss of more than 5% of the actives, or more than 10 clubs becoming none; P59).
+247 active footballers before, 248 now; 0 lost their club. Active guard passed (it refuses a loss of more than 5% of the actives, or more than 10 clubs becoming none; P59).
 
-## Club changes, review each (1)
+## Club changes, review each (2)
 
-- saddam-ben-aziza: Étoile Sportive du Sahel → none
+- karim-laribi: A.S.D. Albalonga → Anzio
+- yassine-boufalgha: Shabaab al Jabal → CO Médenine
 
 ## Other changes
 
-- Added (0): none
+- Added (1): elies-araar-fernandez
 - Removed (0): none
-- Caps or goals changed: 0. Other fields changed: 7.
+- Caps or goals changed: 0. Other fields changed: 244.
 
-## Flags (339)
+## Flags (338)
 
 ### birthdate-january-first (5)
 
@@ -471,7 +471,7 @@ None means the field has no value to rate (for example no current club).
 - Yassine Chikhaoui (Q710223): enwiki 1986-09-21 against frwiki, wikidata 1986-09-22
 - Oussama Darragi (Q967841): wikidata 1987-03-14 against enwiki, frwiki 1987-04-03
 
-### birthplace-country-only (30)
+### birthplace-country-only (31)
 
 - Haythem Mhamdi (Q104184413): born in Tunisia, town unknown
 - Lamjed Ameur (Q104377401): born in Tunisia, town unknown
@@ -491,6 +491,7 @@ None means the field has no value to rate (for example no current club).
 - Youssef Snana (Q131100765): born in Tunisia, town unknown
 - Dhiaeddine Jouini (Q135526387): born in Tunisia, town unknown
 - Omar Jebali (Q140330400): born in Tunisia, town unknown
+- Houssem Habbassi (Q140639948): born in Tunisia, town unknown
 - Hamza Khadhraoui (Q141131522): born in Tunisia, town unknown
 - Rafik Kabou (Q16672073): born in Tunisia, town unknown
 - Mahdi Ouedherfi (Q20109707): born in Tunisia, town unknown
@@ -516,13 +517,12 @@ None means the field has no value to rate (for example no current club).
 - Sadok Sassi (Q510516): 116 caps; Tunisia played 109 matches in his national years
 - Samir Bakaou (Q5564378): 45 caps; Tunisia played 17 matches in his national years
 
-### caps-maybe-stale (12)
+### caps-maybe-stale (11)
 
 - Oussama Bouguerra (Q120993438): frwiki as of 2026-08-01; Tunisia has played 4 matches since
 - Amanallah Memmiche (Q126231513): frwiki as of 2026-09-06; Tunisia has played 4 matches since
 - Faissal Mannai (Q127603168): frwiki as of 2026-04-02; Tunisia has played 9 matches since
-- Mahmoud Ghorbel (Q130241890): frwiki as of 2026-07-31; Tunisia has played 4 matches since
-- Haythem Jouini (Q13418128): frwiki as of 2025-12-25; Tunisia has played 14 matches since
+- Haythem Jouini (Q13418128): frwiki as of 2025-12-30; Tunisia has played 12 matches since
 - Haykeul Chikhaoui (Q18002271): frwiki as of 2026-08-26; Tunisia has played 4 matches since
 - Dylan Bronn (Q26405549): frwiki as of 2026-06-21; Tunisia has played 5 matches since
 - Bassem Srarfi (Q28655133): frwiki as of 2026-07-18; Tunisia has played 4 matches since
@@ -533,7 +533,7 @@ None means the field has no value to rate (for example no current club).
 
 ### caps-newer-but-lower (6)
 
-- Mohamed Belhadj Mahmoud (Q108653548): frwiki 11 (2026-12-22) < enwiki-national 12 (2026-11-17)
+- Mohamed Belhadj Mahmoud (Q108653548): frwiki 11 (2026-12-26) < enwiki-national 12 (2026-11-17)
 - Ziad Jaziri (Q198291): frwiki 63 (2026-07-02) < wikidata 64 (undated)
 - Zoubeir Baya (Q227025): frwiki 71 (2026-11-04) < wikidata 81 (undated)
 - Ali Maâloul (Q2836275): frwiki 91 (2026-12-20) < enwiki-national 98 (2026-11-17)
@@ -560,7 +560,7 @@ None means the field has no value to rate (for example no current club).
 
 ### club-not-on-squad-list (38)
 
-- Abdel Medioub (Q100252023): enwiki-squad Club Africain (2026-09-27) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain
+- Abdel Medioub (Q100252023): enwiki-squad Club Africain (2026-12-26) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain
 - Fahmi Ben Romdhane (Q100626510): frwiki-squad Espérance sportive de Tunis (football) (2026-07-01) does not list him at Espérance Sportive de Tunis
 - Achraf Ben Dhiaf (Q104406546): enwiki-squad Étoile Sportive du Sahel (2026-09-15) and frwiki-squad Étoile sportive du Sahel (football) (2026-07-01) does not list him at Étoile Sportive du Sahel
 - Fedi Arfaoui (Q104440602): enwiki-squad US Monastir (football) (2026-09-15) does not list him at US Monastir
@@ -577,22 +577,22 @@ None means the field has no value to rate (for example no current club).
 - Koussay Maacha (Q133130622): enwiki-squad AS Marsa (2026-09-15) does not list him at AS Marsa
 - Dhiaeddine Jouini (Q135526387): enwiki-squad ES Zarzis (2026-09-22) does not list him at ES Zarzis
 - Alaeddine Bouslimi (Q16382870): enwiki-squad ES Métlaoui (2026-10-02) does not list him at Etoile Sportive de Metlaoui
-- Fakhreddine Jaziri (Q16635642): enwiki-squad Club Africain (2026-09-27) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain
+- Fakhreddine Jaziri (Q16635642): enwiki-squad Club Africain (2026-12-26) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain
 - Mohamed Amine Nefzi (Q16664913): enwiki-squad US Monastir (football) (2026-09-15) does not list him at US Monastir
 - Sami Hlel (Q17350654): enwiki-squad AS Marsa (2026-09-15) does not list him at AS Marsa
-- Yassine Meriah (Q19956607): enwiki-squad Club Africain (2026-09-27) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain
+- Yassine Meriah (Q19956607): enwiki-squad Club Africain (2026-12-26) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain
 - Chiheb Zoghlami (Q20127327): enwiki-squad JS El Omrane (2026-09-27) does not list him at Jeunesse sportive d'El Omrane
 - Elyès Jlassi (Q20751695): enwiki-squad Stade Tunisien (2026-09-15) does not list him at Stade Tunisien
 - Sliman Kchouk (Q24151009): enwiki-squad ES Métlaoui (2026-10-02) does not list him at Etoile Sportive de Metlaoui
 - Chiheb Ben Fradj (Q24951507): enwiki-squad CS Hammam-Lif (2026-09-27) does not list him at CS Hammam-Lif
 - Foued Khraifi (Q25390813): enwiki-squad CS Hammam-Lif (2026-09-27) does not list him at CS Hammam-Lif
 - Manoubi Haddad (Q30729319): enwiki-squad Olympique Béja (2026-09-15) does not list him at Olympique Béja
-- Hamza Agrebi (Q3126597): enwiki-squad Club Africain (2026-09-27) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain
+- Hamza Agrebi (Q3126597): enwiki-squad Club Africain (2026-12-26) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain
 - Hamza Hadda (Q3126608): enwiki-squad Stade Tunisien (2026-09-15) does not list him at Stade Tunisien
-- Mehdi Ressaissi (Q3304526): enwiki-squad Club Africain (2026-09-27) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain
+- Mehdi Ressaissi (Q3304526): enwiki-squad Club Africain (2026-12-26) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain
 - Seifeddine Charfi (Q46019586): enwiki-squad ES Zarzis (2026-09-22) does not list him at ES Zarzis
 - Ayoub Tlili (Q55806704): enwiki-squad ES Métlaoui (2026-10-02) does not list him at Etoile Sportive de Metlaoui
-- Abdelkader Oueslati (Q599802): enwiki-squad Club Africain (2026-09-27) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain
+- Abdelkader Oueslati (Q599802): enwiki-squad Club Africain (2026-12-26) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain
 - Jasser Khmiri (Q61342214): enwiki-squad Olympique Béja (2026-09-15) does not list him at Olympique Béja
 - Assil Jaziri (Q62929773): enwiki-squad JS El Omrane (2026-09-27) does not list him at Jeunesse sportive d'El Omrane
 - Raed Fedaa (Q64593963): enwiki-squad ES Métlaoui (2026-10-02) does not list him at Etoile Sportive de Metlaoui
@@ -618,7 +618,7 @@ None means the field has no value to rate (for example no current club).
 - Ayoub Tlili (Q55806704): override Q3592516, frwiki Q3550543
 - Änis Ben-Hatira (Q62082): override Q920263, frwiki Q102720
 
-### club-sources-disagree (24)
+### club-sources-disagree (23)
 
 - Larry Azouni (Q10558287): frwiki Emirates Club (2026-11-28) vs enwiki Dibba Al-Hisn Sports Club (undated)
 - Nour Zamen Zammouri (Q110989845): frwiki Alhiyad Sports Club (2026-06-27) vs enwiki CS Sfaxien (undated)
@@ -642,7 +642,6 @@ None means the field has no value to rate (for example no current club).
 - Nassim Hnid (Q60668439): frwiki Al-Ramtha SC (2026-08-18) vs enwiki Étoile Sportive du Sahel (undated)
 - Änis Ben-Hatira (Q62082): frwiki Hertha BSC (2026-12-11) vs enwiki Hertha BSC II (undated)
 - Rayanne Khemais (Q64746846): frwiki Olympique Alès (2026-06-21) vs enwiki Stade Tunisien (undated)
-- Karim Laribi (Q723767): frwiki A.S.D. Albalonga (2026-12-20) vs enwiki Anzio (undated)
 - Malek Baayou (Q90820356): frwiki ES Hammam-Sousse (2026-08-30) vs enwiki Étoile Sportive du Sahel (undated)
 
 ### club-staff-role (12)
@@ -660,12 +659,13 @@ None means the field has no value to rate (for example no current club).
 - Mehdi Nafti (Q380173): enwiki: Mehdi Nafti
 - Mehdi Nafti (Q380173): frwiki: Sociedad Deportiva Ponferradina is where the other page has him on the staff
 
-### club-unresolved (4)
+### club-unresolved (5)
 
 - Faouzi Rouissi (Q1377046): frwiki: Tunisie -16
 - Mohamed Gouaida (Q18572053): frwiki: ESV Südstern Singen
 - Mohamed Amine Meskini (Q58469424): frwiki: Al Watan SC
 - Afif Jebali (Q65127449): frwiki: Al-Butnan FC
+- Karim Laribi (Q723767): frwiki: Atletico Ardea
 
 ### fr-undated-spell (5)
 
@@ -686,7 +686,7 @@ None means the field has no value to rate (for example no current club).
 
 - Sadok Kadida (Q137970986): caps 1 from an override; frwiki has no senior row and no source gives his goals
 
-### governorate-unresolved (62)
+### governorate-unresolved (61)
 
 - Haythem Mhamdi (Q104184413): Tunisia
 - Lamjed Ameur (Q104377401): Tunisia
@@ -721,11 +721,10 @@ None means the field has no value to rate (for example no current club).
 - Ghaith Zaalouni (Q139853855): no birthplace
 - Omar Jebali (Q140330400): Tunisia
 - Mohamed Iyadh Riahi (Q140607859): no birthplace
-- Houssem Habbassi (Q140639948): no birthplace
+- Houssem Habbassi (Q140639948): Tunisia
 - Yassine Bouabid (Q141130531): no birthplace
 - Charfeddine Ouni (Q141130817): no birthplace
 - Hamza Khadhraoui (Q141131522): Tunisia
-- Moez Haj Ali (Q141159171): no birthplace
 - Ghassen Mahersi (Q141391810): no birthplace
 - Rafik Kabou (Q16672073): Tunisia
 - Mahdi Ouedherfi (Q20109707): Tunisia
@@ -846,5 +845,5 @@ None means the field has no value to rate (for example no current club).
 
 ## Honours to curate (data/curated/honours.json)
 
-- Ligue 1 seasons without a winner since 1990–91: 2019–20, 2020–21, 2021–22, 2022–23, 2023–24, 2024–25
-- Tunisian Cup seasons without a winner since 1990–91: 1990–91, 1991–92, 1992–93, 1993–94, 1994–95, 1995–96, 1996–97, 1997–98, 1998–99, 1999–00, 2000–01, 2001–02, 2002–03, 2003–04, 2004–05, 2005–06, 2006–07, 2007–08, 2008–09, 2009–10, 2010–11, 2011–12, 2012–13, 2022–23, 2023–24, 2024–25, 2025–26
+- Ligue 1 seasons without a winner since 1990–91: 2019–20, 2020–21, 2021–22, 2022–23, 2023–24, 2024–25, 2026–27
+- Tunisian Cup seasons without a winner since 1990–91: 1990–91, 1991–92, 1992–93, 1993–94, 1994–95, 1995–96, 1996–97, 1997–98, 1998–99, 1999–00, 2000–01, 2001–02, 2002–03, 2003–04, 2004–05, 2005–06, 2006–07, 2007–08, 2008–09, 2009–10, 2010–11, 2011–12, 2012–13, 2022–23, 2023–24, 2024–25, 2025–26, 2026–27
