@@ -173,11 +173,11 @@
         "score": 3.35,
         "tier": "C",
         "views": {
-          "en": 552,
+          "en": 575,
           "fr": 0,
-          "ar": 555
+          "ar": 556
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -388,14 +388,14 @@
         }
       },
       "fame": {
-        "score": 3.57,
+        "score": 3.58,
         "tier": "C",
         "views": {
-          "en": 567,
-          "fr": 1780,
-          "ar": 165
+          "en": 528,
+          "fr": 1938,
+          "ar": 136
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -814,11 +814,11 @@
         "score": 3.95,
         "tier": "C",
         "views": {
-          "en": 1565,
-          "fr": 2672,
-          "ar": 1088
+          "en": 1586,
+          "fr": 2706,
+          "ar": 1074
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -1374,14 +1374,14 @@
         }
       },
       "fame": {
-        "score": 3.63,
+        "score": 3.64,
         "tier": "C",
         "views": {
-          "en": 1196,
+          "en": 1140,
           "fr": 0,
-          "ar": 1026
+          "ar": 1074
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -1592,11 +1592,11 @@
         "score": 3.82,
         "tier": "C",
         "views": {
-          "en": 1433,
+          "en": 1454,
           "fr": 0,
-          "ar": 1707
+          "ar": 1737
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -1826,14 +1826,14 @@
         }
       },
       "fame": {
-        "score": 3.24,
+        "score": 3.25,
         "tier": "C",
         "views": {
           "en": 0,
-          "fr": 653,
-          "ar": 257
+          "fr": 687,
+          "ar": 255
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -2047,11 +2047,11 @@
         "score": 3.53,
         "tier": "C",
         "views": {
-          "en": 625,
-          "fr": 1063,
-          "ar": 382
+          "en": 638,
+          "fr": 1066,
+          "ar": 391
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -2230,14 +2230,14 @@
         }
       },
       "fame": {
-        "score": 3.53,
+        "score": 3.56,
         "tier": "C",
         "views": {
-          "en": 0,
-          "fr": 400,
-          "ar": 942
+          "en": 13,
+          "fr": 547,
+          "ar": 943
         },
-        "window": "202511-202610",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -2446,14 +2446,14 @@
         }
       },
       "fame": {
-        "score": 3.5,
+        "score": 3.45,
         "tier": "C",
         "views": {
-          "en": 1398,
-          "fr": 656,
-          "ar": 267
+          "en": 1358,
+          "fr": 544,
+          "ar": 215
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -2687,11 +2687,11 @@
         "score": 4.68,
         "tier": "B",
         "views": {
-          "en": 6431,
-          "fr": 12377,
-          "ar": 7495
+          "en": 6415,
+          "fr": 12356,
+          "ar": 7567
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -3289,14 +3289,14 @@
         }
       },
       "fame": {
-        "score": 4.41,
+        "score": 4.42,
         "tier": "C",
         "views": {
-          "en": 14131,
-          "fr": 4615,
-          "ar": 1551
+          "en": 14316,
+          "fr": 4867,
+          "ar": 1603
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -3386,7 +3386,7 @@
           "clubName": "Al-Butnan FC",
           "from": 2026,
           "to": null,
-          "apps": 7,
+          "apps": 8,
           "goals": 3,
           "loan": false
         }
@@ -3488,8 +3488,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-18",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2027-01-01",
           "ref": "Afif Jebali",
           "confidence": "medium",
           "agreeing": [
@@ -3523,14 +3523,14 @@
         }
       },
       "fame": {
-        "score": 2.78,
+        "score": 2.77,
         "tier": "D",
         "views": {
-          "en": 160,
-          "fr": 162,
-          "ar": 67
+          "en": 155,
+          "fr": 150,
+          "ar": 71
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -4200,14 +4200,14 @@
         }
       },
       "fame": {
-        "score": 4.65,
+        "score": 4.58,
         "tier": "B",
         "views": {
-          "en": 8975,
-          "fr": 15957,
-          "ar": 3952
+          "en": 8110,
+          "fr": 13347,
+          "ar": 3203
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -4227,14 +4227,14 @@
       "clubId": "fc-shakhtar-donetsk",
       "caps": 9,
       "goals": 0,
-      "capsAsOf": "2026-12-09",
+      "capsAsOf": "2026-12-27",
       "history": [
         {
           "clubId": "cs-sfaxien",
           "clubName": "CS Sfaxien",
           "from": 2019,
           "to": 2024,
-          "apps": 98,
+          "apps": 101,
           "goals": 5,
           "loan": false
         },
@@ -4336,7 +4336,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-31",
-          "asOf": "2026-12-09",
+          "asOf": "2026-12-27",
           "ref": "Alaa Ghram",
           "confidence": "high",
           "agreeing": [
@@ -4347,8 +4347,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-09",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Alaa Ghram",
           "confidence": "high",
           "agreeing": [
@@ -4358,8 +4358,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-09",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Alaa Ghram",
           "confidence": "high",
           "agreeing": [
@@ -4371,7 +4371,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-09",
+          "asOf": "2026-12-27",
           "ref": "Alaa Ghram",
           "confidence": "high",
           "agreeing": [
@@ -4381,14 +4381,14 @@
         }
       },
       "fame": {
-        "score": 4.24,
+        "score": 4.23,
         "tier": "C",
         "views": {
-          "en": 9433,
-          "fr": 4283,
-          "ar": 502
+          "en": 9229,
+          "fr": 4060,
+          "ar": 512
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -4661,14 +4661,14 @@
         }
       },
       "fame": {
-        "score": 3.47,
+        "score": 3.46,
         "tier": "C",
         "views": {
-          "en": 245,
-          "fr": 649,
-          "ar": 587
+          "en": 232,
+          "fr": 665,
+          "ar": 553
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -4913,14 +4913,14 @@
         }
       },
       "fame": {
-        "score": 3.61,
+        "score": 3.57,
         "tier": "C",
         "views": {
-          "en": 680,
-          "fr": 1448,
-          "ar": 413
+          "en": 643,
+          "fr": 1298,
+          "ar": 363
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -5329,14 +5329,14 @@
         }
       },
       "fame": {
-        "score": 4.23,
+        "score": 4.08,
         "tier": "C",
         "views": {
-          "en": 7300,
+          "en": 5616,
           "fr": 0,
-          "ar": 3186
+          "ar": 2166
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -5737,14 +5737,14 @@
         }
       },
       "fame": {
-        "score": 5.04,
-        "tier": "A",
+        "score": 4.96,
+        "tier": "B",
         "views": {
-          "en": 34437,
-          "fr": 35703,
-          "ar": 6889
+          "en": 30237,
+          "fr": 29940,
+          "ar": 5597
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -6011,14 +6011,14 @@
         }
       },
       "fame": {
-        "score": 2.84,
+        "score": 2.86,
         "tier": "D",
         "views": {
           "en": 0,
-          "fr": 281,
-          "ar": 91
+          "fr": 286,
+          "ar": 96
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -6586,14 +6586,14 @@
         }
       },
       "fame": {
-        "score": 2.42,
+        "score": 2.57,
         "tier": "D",
         "views": {
-          "en": 146,
+          "en": 256,
           "fr": 0,
-          "ar": 38
+          "ar": 37
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -7105,14 +7105,14 @@
         }
       },
       "fame": {
-        "score": 5,
-        "tier": "A",
+        "score": 4.93,
+        "tier": "B",
         "views": {
-          "en": 14693,
-          "fr": 13510,
-          "ar": 21775
+          "en": 12366,
+          "fr": 10751,
+          "ar": 18879
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -7467,14 +7467,14 @@
         }
       },
       "fame": {
-        "score": 4.1,
+        "score": 4.12,
         "tier": "C",
         "views": {
-          "en": 4729,
-          "fr": 4293,
-          "ar": 495
+          "en": 4971,
+          "fr": 4333,
+          "ar": 566
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -7900,14 +7900,14 @@
         }
       },
       "fame": {
-        "score": 4.13,
+        "score": 4.1,
         "tier": "C",
         "views": {
-          "en": 1898,
-          "fr": 3575,
-          "ar": 2090
+          "en": 1790,
+          "fr": 3317,
+          "ar": 1925
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -8120,14 +8120,14 @@
         }
       },
       "fame": {
-        "score": 4.25,
+        "score": 4.24,
         "tier": "C",
         "views": {
-          "en": 4148,
-          "fr": 7386,
-          "ar": 820
+          "en": 3944,
+          "fr": 7399,
+          "ar": 788
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -8590,11 +8590,11 @@
         "score": 2.97,
         "tier": "D",
         "views": {
-          "en": 224,
-          "fr": 354,
-          "ar": 60
+          "en": 231,
+          "fr": 340,
+          "ar": 67
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -8820,14 +8820,14 @@
         }
       },
       "fame": {
-        "score": 3.32,
+        "score": 3.33,
         "tier": "C",
         "views": {
-          "en": 270,
-          "fr": 559,
-          "ar": 332
+          "en": 268,
+          "fr": 569,
+          "ar": 337
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -9016,14 +9016,14 @@
         }
       },
       "fame": {
-        "score": 2.32,
+        "score": 2.35,
         "tier": "D",
         "views": {
-          "en": 144,
+          "en": 143,
           "fr": 0,
-          "ar": 21
+          "ar": 26
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -9650,14 +9650,14 @@
         }
       },
       "fame": {
-        "score": 4.34,
+        "score": 4.05,
         "tier": "C",
         "views": {
-          "en": 8359,
-          "fr": 4684,
-          "ar": 2212
+          "en": 6462,
+          "fr": 1385,
+          "ar": 862
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -9819,14 +9819,14 @@
         }
       },
       "fame": {
-        "score": 3.87,
+        "score": 3.86,
         "tier": "C",
         "views": {
-          "en": 2850,
-          "fr": 2031,
-          "ar": 496
+          "en": 2819,
+          "fr": 1982,
+          "ar": 469
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -10242,14 +10242,14 @@
         }
       },
       "fame": {
-        "score": 2.63,
+        "score": 2.62,
         "tier": "D",
         "views": {
-          "en": 291,
+          "en": 280,
           "fr": 0,
-          "ar": 44
+          "ar": 45
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -10700,14 +10700,14 @@
         }
       },
       "fame": {
-        "score": 4.02,
+        "score": 3.99,
         "tier": "C",
         "views": {
-          "en": 3987,
-          "fr": 2085,
-          "ar": 1126
+          "en": 3787,
+          "fr": 1941,
+          "ar": 1014
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -10919,14 +10919,14 @@
         }
       },
       "fame": {
-        "score": 4.83,
+        "score": 4.82,
         "tier": "B",
         "views": {
-          "en": 49535,
-          "fr": 9087,
-          "ar": 1434
+          "en": 48823,
+          "fr": 8449,
+          "ar": 1299
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -11392,14 +11392,14 @@
         }
       },
       "fame": {
-        "score": 2.56,
+        "score": 2.57,
         "tier": "D",
         "views": {
-          "en": 159,
+          "en": 161,
           "fr": 0,
-          "ar": 68
+          "ar": 70
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -11576,11 +11576,11 @@
         "score": 4.08,
         "tier": "C",
         "views": {
-          "en": 11130,
+          "en": 11082,
           "fr": 0,
-          "ar": 270
+          "ar": 285
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -11763,11 +11763,11 @@
         "score": 3.48,
         "tier": "C",
         "views": {
-          "en": 492,
-          "fr": 1549,
+          "en": 478,
+          "fr": 1554,
           "ar": 60
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -11971,11 +11971,11 @@
         "score": 3.31,
         "tier": "C",
         "views": {
-          "en": 807,
-          "fr": 386,
-          "ar": 221
+          "en": 792,
+          "fr": 406,
+          "ar": 219
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -12436,14 +12436,14 @@
         }
       },
       "fame": {
-        "score": 3.94,
+        "score": 3.9,
         "tier": "C",
         "views": {
-          "en": 2874,
-          "fr": 2391,
-          "ar": 747
+          "en": 2772,
+          "fr": 2202,
+          "ar": 653
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -12662,7 +12662,8 @@
           "confidence": "high",
           "agreeing": [
             "enwiki",
-            "frwiki"
+            "frwiki",
+            "wikidata"
           ]
         },
         "caps": {
@@ -12880,14 +12881,14 @@
         }
       },
       "fame": {
-        "score": 4.76,
+        "score": 4.64,
         "tier": "B",
         "views": {
-          "en": 20907,
-          "fr": 14366,
-          "ar": 4912
+          "en": 18043,
+          "fr": 10333,
+          "ar": 3384
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -13120,14 +13121,14 @@
         }
       },
       "fame": {
-        "score": 4.13,
+        "score": 4.11,
         "tier": "C",
         "views": {
-          "en": 1278,
-          "fr": 4580,
-          "ar": 1803
+          "en": 1267,
+          "fr": 4411,
+          "ar": 1652
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -13228,7 +13229,7 @@
           "clubName": "Naft Maysan",
           "from": 2026,
           "to": null,
-          "apps": 13,
+          "apps": 14,
           "goals": 0,
           "loan": false
         }
@@ -13307,7 +13308,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-11",
+          "asOf": "2026-12-26",
           "ref": "Aymen Mahmoud",
           "confidence": "medium",
           "agreeing": [
@@ -13317,8 +13318,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-11",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-26",
           "ref": "Aymen Mahmoud",
           "confidence": "medium",
           "agreeing": [
@@ -13350,14 +13351,14 @@
         }
       },
       "fame": {
-        "score": 2.72,
+        "score": 2.71,
         "tier": "D",
         "views": {
           "en": 0,
-          "fr": 346,
+          "fr": 339,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -13749,14 +13750,14 @@
         }
       },
       "fame": {
-        "score": 2.37,
+        "score": 2.39,
         "tier": "D",
         "views": {
           "en": 0,
-          "fr": 157,
+          "fr": 162,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -13959,14 +13960,14 @@
         }
       },
       "fame": {
-        "score": 3.69,
+        "score": 3.7,
         "tier": "C",
         "views": {
-          "en": 477,
-          "fr": 1415,
-          "ar": 780
+          "en": 462,
+          "fr": 1451,
+          "ar": 800
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -14167,14 +14168,14 @@
         }
       },
       "fame": {
-        "score": 3.94,
+        "score": 3.92,
         "tier": "C",
         "views": {
-          "en": 1610,
-          "fr": 3571,
-          "ar": 570
+          "en": 1557,
+          "fr": 3381,
+          "ar": 549
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -14194,7 +14195,7 @@
       "clubId": "esperance-sportive-de-tunis",
       "caps": 22,
       "goals": 0,
-      "capsAsOf": "2026-12-22",
+      "capsAsOf": "2026-12-26",
       "history": [
         {
           "clubId": "as-gabes",
@@ -14219,7 +14220,7 @@
           "clubName": "Espérance Sportive de Tunis",
           "from": 2024,
           "to": null,
-          "apps": 62,
+          "apps": 63,
           "goals": 0,
           "loan": false
         }
@@ -14323,7 +14324,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-22",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-26",
           "ref": "Béchir Ben Saïd",
           "confidence": "high",
           "agreeing": [
@@ -14335,8 +14336,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-22",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-26",
           "ref": "Béchir Ben Saïd",
           "confidence": "high",
           "agreeing": [
@@ -14346,8 +14347,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-22",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-26",
           "ref": "Béchir Ben Saïd",
           "confidence": "high",
           "agreeing": [
@@ -14358,7 +14359,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-26",
           "ref": "Béchir Ben Saïd",
           "confidence": "high",
           "agreeing": [
@@ -14379,14 +14380,14 @@
         }
       },
       "fame": {
-        "score": 4.47,
+        "score": 4.42,
         "tier": "C",
         "views": {
-          "en": 6079,
-          "fr": 9303,
-          "ar": 3267
+          "en": 4994,
+          "fr": 7990,
+          "ar": 3055
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -14814,14 +14815,14 @@
         }
       },
       "fame": {
-        "score": 3.8,
+        "score": 3.81,
         "tier": "C",
         "views": {
-          "en": 584,
-          "fr": 2590,
-          "ar": 625
+          "en": 612,
+          "fr": 2601,
+          "ar": 633
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -15029,14 +15030,14 @@
         }
       },
       "fame": {
-        "score": 2.95,
+        "score": 2.93,
         "tier": "D",
         "views": {
-          "en": 275,
-          "fr": 202,
-          "ar": 105
+          "en": 270,
+          "fr": 197,
+          "ar": 98
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -15209,14 +15210,14 @@
         }
       },
       "fame": {
-        "score": 2.76,
+        "score": 2.78,
         "tier": "D",
         "views": {
-          "en": 351,
+          "en": 347,
           "fr": 0,
-          "ar": 76
+          "ar": 86
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -15643,14 +15644,14 @@
         }
       },
       "fame": {
-        "score": 3.2,
+        "score": 3.19,
         "tier": "C",
         "views": {
           "en": 0,
-          "fr": 1047,
+          "fr": 1024,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -15867,10 +15868,10 @@
         "tier": "D",
         "views": {
           "en": 0,
-          "fr": 137,
-          "ar": 106
+          "fr": 141,
+          "ar": 104
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -16249,14 +16250,14 @@
         }
       },
       "fame": {
-        "score": 3.77,
+        "score": 3.78,
         "tier": "C",
         "views": {
-          "en": 760,
-          "fr": 2706,
-          "ar": 375
+          "en": 763,
+          "fr": 2654,
+          "ar": 417
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -16423,11 +16424,11 @@
         "score": 2.65,
         "tier": "D",
         "views": {
-          "en": 307,
+          "en": 290,
           "fr": 0,
-          "ar": 46
+          "ar": 52
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -16759,14 +16760,14 @@
         }
       },
       "fame": {
-        "score": 2.29,
+        "score": 2.33,
         "tier": "D",
         "views": {
           "en": 0,
-          "fr": 129,
+          "fr": 141,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -17009,10 +17010,10 @@
         "tier": "D",
         "views": {
           "en": 0,
-          "fr": 627,
+          "fr": 620,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -17102,7 +17103,7 @@
           "clubName": "Espérance Sportive de Tunis",
           "from": 2025,
           "to": null,
-          "apps": 47,
+          "apps": 48,
           "goals": 3,
           "loan": false
         }
@@ -17190,7 +17191,7 @@
         },
         "history": {
           "source": "enwiki",
-          "retrievedAt": "2026-12-25",
+          "retrievedAt": "2027-01-02",
           "ref": "Chiheb Jebali",
           "confidence": "low",
           "agreeing": [
@@ -17222,10 +17223,14 @@
         }
       },
       "fame": {
-        "score": null,
-        "tier": null,
-        "views": null,
-        "window": null,
+        "score": 3.54,
+        "tier": "C",
+        "views": {
+          "en": 4,
+          "fr": 0,
+          "ar": 1163
+        },
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -17379,14 +17384,14 @@
         }
       },
       "fame": {
-        "score": 3.6,
+        "score": 3.52,
         "tier": "C",
         "views": {
-          "en": 2624,
+          "en": 2284,
           "fr": 0,
-          "ar": 439
+          "ar": 335
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -17677,14 +17682,14 @@
         }
       },
       "fame": {
-        "score": 3.45,
+        "score": 3.46,
         "tier": "C",
         "views": {
-          "en": 339,
-          "fr": 998,
-          "ar": 336
+          "en": 328,
+          "fr": 1014,
+          "ar": 345
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -18073,14 +18078,14 @@
         }
       },
       "fame": {
-        "score": 3.02,
+        "score": 3,
         "tier": "C",
         "views": {
-          "en": 398,
-          "fr": 317,
-          "ar": 57
+          "en": 381,
+          "fr": 307,
+          "ar": 55
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -18264,11 +18269,11 @@
         "score": 2.7,
         "tier": "D",
         "views": {
-          "en": 278,
+          "en": 263,
           "fr": 0,
-          "ar": 75
+          "ar": 80
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -18487,14 +18492,14 @@
         }
       },
       "fame": {
-        "score": 5.03,
-        "tier": "A",
+        "score": 4.82,
+        "tier": "B",
         "views": {
-          "en": 35654,
-          "fr": 36183,
-          "ar": 5402
+          "en": 29035,
+          "fr": 18984,
+          "ar": 2719
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -18706,14 +18711,14 @@
         }
       },
       "fame": {
-        "score": 5.01,
-        "tier": "A",
+        "score": 4.73,
+        "tier": "B",
         "views": {
-          "en": 41577,
-          "fr": 31088,
-          "ar": 4822
+          "en": 28469,
+          "fr": 12889,
+          "ar": 1978
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -18935,14 +18940,168 @@
         }
       },
       "fame": {
-        "score": 4.86,
+        "score": 4.78,
         "tier": "B",
         "views": {
-          "en": 37472,
-          "fr": 17199,
-          "ar": 3186
+          "en": 34582,
+          "fr": 12528,
+          "ar": 2302
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
+        "localStar": false
+      }
+    },
+    {
+      "id": "elies-araar-fernandez",
+      "wikidataId": "Q142890960",
+      "nameLatin": "Elies Araar Fernandez",
+      "nameArabic": null,
+      "nameFrench": "Elies Araar Fernandez",
+      "aliases": [
+        "Elies Araar",
+        "Elies Fernandez"
+      ],
+      "position": "defender",
+      "positionDetail": "Left-back",
+      "birthDate": "2006-10-07",
+      "birthPlace": "Nice",
+      "birthCountry": "FR",
+      "governorate": null,
+      "clubId": "esperance-sportive-de-tunis",
+      "caps": 0,
+      "goals": 0,
+      "capsAsOf": null,
+      "history": [
+        {
+          "clubId": "rc-strasbourg-alsace",
+          "clubName": "RC Strasbourg Alsace",
+          "from": 2024,
+          "to": 2026,
+          "apps": 0,
+          "goals": 0,
+          "loan": false
+        },
+        {
+          "clubId": "esperance-sportive-de-tunis",
+          "clubName": "Espérance Sportive de Tunis",
+          "from": 2026,
+          "to": null,
+          "apps": 3,
+          "goals": 0,
+          "loan": false
+        }
+      ],
+      "photo": null,
+      "wiki": {
+        "en": "Elies Araar",
+        "fr": null,
+        "ar": null
+      },
+      "pools": {
+        "active": true,
+        "legend": false
+      },
+      "provenance": {
+        "nameLatin": {
+          "source": "wikidata",
+          "retrievedAt": "2027-01-02",
+          "ref": "label Q142890960",
+          "confidence": "low",
+          "agreeing": [
+            "wikidata"
+          ],
+          "confidenceNote": "enwiki Elies Araar (undated) differs"
+        },
+        "birthDate": {
+          "source": "wikidata",
+          "retrievedAt": "2027-01-02",
+          "ref": "P569 Q142890960",
+          "confidence": "high",
+          "agreeing": [
+            "wikidata",
+            "enwiki"
+          ]
+        },
+        "position": {
+          "source": "enwiki",
+          "retrievedAt": "2027-01-02",
+          "ref": "Elies Araar",
+          "confidence": "high",
+          "agreeing": [
+            "enwiki",
+            "wikidata"
+          ]
+        },
+        "positionDetail": {
+          "source": "enwiki",
+          "retrievedAt": "2027-01-02",
+          "ref": "Elies Araar",
+          "confidence": "high",
+          "agreeing": [
+            "enwiki",
+            "wikidata"
+          ]
+        },
+        "birthPlace": {
+          "source": "wikidata",
+          "retrievedAt": "2027-01-02",
+          "ref": "P19 Q142890960",
+          "confidence": "medium",
+          "agreeing": [
+            "wikidata"
+          ],
+          "confidenceNote": "one source, precise (P36)"
+        },
+        "clubId": {
+          "source": "enwiki",
+          "retrievedAt": "2027-01-02",
+          "ref": "Elies Araar",
+          "confidence": "high",
+          "agreeing": [
+            "enwiki",
+            "frwiki-squad"
+          ]
+        },
+        "history": {
+          "source": "enwiki",
+          "retrievedAt": "2027-01-02",
+          "ref": "Elies Araar",
+          "confidence": "low",
+          "agreeing": [
+            "enwiki"
+          ],
+          "confidenceNote": "one undated source"
+        },
+        "caps": {
+          "source": "enwiki",
+          "retrievedAt": "2027-01-02",
+          "ref": "Elies Araar",
+          "confidence": "low",
+          "agreeing": [
+            "enwiki"
+          ],
+          "confidenceNote": "no senior national row"
+        },
+        "goals": {
+          "source": "enwiki",
+          "retrievedAt": "2027-01-02",
+          "ref": "Elies Araar",
+          "confidence": "low",
+          "agreeing": [
+            "enwiki"
+          ],
+          "confidenceNote": "no senior national row"
+        }
+      },
+      "fame": {
+        "score": 0,
+        "tier": "D",
+        "views": {
+          "en": 0,
+          "fr": 0,
+          "ar": 0
+        },
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -19148,14 +19307,14 @@
         }
       },
       "fame": {
-        "score": 5.07,
-        "tier": "A",
+        "score": 4.98,
+        "tier": "B",
         "views": {
-          "en": 56413,
-          "fr": 28355,
-          "ar": 5942
+          "en": 50211,
+          "fr": 20786,
+          "ar": 4548
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -19385,14 +19544,14 @@
         }
       },
       "fame": {
-        "score": 3.94,
+        "score": 3.93,
         "tier": "C",
         "views": {
-          "en": 2513,
-          "fr": 2714,
-          "ar": 684
+          "en": 2394,
+          "fr": 2709,
+          "ar": 712
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -19632,14 +19791,14 @@
         }
       },
       "fame": {
-        "score": 3.5,
+        "score": 3.48,
         "tier": "C",
         "views": {
-          "en": 1080,
-          "fr": 760,
-          "ar": 321
+          "en": 1026,
+          "fr": 723,
+          "ar": 310
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -19793,14 +19952,14 @@
         }
       },
       "fame": {
-        "score": 2.72,
+        "score": 2.71,
         "tier": "D",
         "views": {
-          "en": 426,
+          "en": 410,
           "fr": 0,
-          "ar": 32
+          "ar": 34
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -20181,14 +20340,14 @@
         }
       },
       "fame": {
-        "score": 2.76,
+        "score": 2.77,
         "tier": "D",
         "views": {
-          "en": 248,
+          "en": 247,
           "fr": 0,
-          "ar": 107
+          "ar": 113
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -20407,11 +20566,11 @@
         "score": 4.01,
         "tier": "C",
         "views": {
-          "en": 4074,
-          "fr": 3546,
-          "ar": 303
+          "en": 4223,
+          "fr": 3381,
+          "ar": 309
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -20670,14 +20829,14 @@
         }
       },
       "fame": {
-        "score": 4.4,
+        "score": 4.41,
         "tier": "C",
         "views": {
-          "en": 6553,
-          "fr": 5668,
-          "ar": 3270
+          "en": 6308,
+          "fr": 5894,
+          "ar": 3483
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -20898,14 +21057,14 @@
         }
       },
       "fame": {
-        "score": 2.87,
+        "score": 2.86,
         "tier": "D",
         "views": {
-          "en": 179,
-          "fr": 186,
-          "ar": 92
+          "en": 158,
+          "fr": 214,
+          "ar": 83
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -21250,14 +21409,14 @@
         }
       },
       "fame": {
-        "score": 2.98,
+        "score": 2.97,
         "tier": "D",
         "views": {
-          "en": 766,
+          "en": 747,
           "fr": 0,
-          "ar": 63
+          "ar": 64
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -21599,14 +21758,14 @@
         }
       },
       "fame": {
-        "score": 2.95,
-        "tier": "D",
+        "score": 3.03,
+        "tier": "C",
         "views": {
-          "en": 395,
+          "en": 452,
           "fr": 0,
-          "ar": 167
+          "ar": 207
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -21791,9 +21950,9 @@
         "views": {
           "en": 159,
           "fr": 0,
-          "ar": 30
+          "ar": 31
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -21892,7 +22051,7 @@
           "clubName": "Al-Ain FC",
           "from": 2026,
           "to": null,
-          "apps": 12,
+          "apps": 13,
           "goals": 5,
           "loan": false
         }
@@ -21975,7 +22134,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-25",
+          "asOf": "2027-01-01",
           "ref": "Fedi Ben Choug",
           "confidence": "medium",
           "agreeing": [
@@ -21985,8 +22144,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-26",
-          "asOf": "2026-12-25",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2027-01-01",
           "ref": "Fedi Ben Choug",
           "confidence": "medium",
           "agreeing": [
@@ -22020,14 +22179,14 @@
         }
       },
       "fame": {
-        "score": 3.42,
+        "score": 3.43,
         "tier": "C",
         "views": {
-          "en": 551,
-          "fr": 1138,
-          "ar": 129
+          "en": 561,
+          "fr": 1131,
+          "ar": 140
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -22448,14 +22607,14 @@
         }
       },
       "fame": {
-        "score": 5.06,
-        "tier": "A",
+        "score": 4.89,
+        "tier": "B",
         "views": {
-          "en": 24054,
-          "fr": 25580,
-          "ar": 17570
+          "en": 17801,
+          "fr": 15794,
+          "ar": 11969
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -22478,7 +22637,7 @@
       "clubId": "hatta-club",
       "caps": 16,
       "goals": 3,
-      "capsAsOf": "2026-11-22",
+      "capsAsOf": "2026-12-27",
       "history": [
         {
           "clubId": "as-marsa",
@@ -22539,8 +22698,8 @@
           "clubName": "Hatta Club",
           "from": 2026,
           "to": null,
-          "apps": 9,
-          "goals": 3,
+          "apps": 13,
+          "goals": 4,
           "loan": false
         }
       ],
@@ -22632,7 +22791,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-11-22",
+          "asOf": "2026-12-27",
           "ref": "Firas Ben Larbi",
           "confidence": "high",
           "agreeing": [
@@ -22642,8 +22801,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-11-22",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Firas Ben Larbi",
           "confidence": "high",
           "agreeing": [
@@ -22653,8 +22812,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-11-22",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Firas Ben Larbi",
           "confidence": "medium",
           "agreeing": [
@@ -22666,7 +22825,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-11-22",
+          "asOf": "2026-12-27",
           "ref": "Firas Ben Larbi",
           "confidence": "medium",
           "agreeing": [
@@ -22676,14 +22835,14 @@
         }
       },
       "fame": {
-        "score": 3.93,
+        "score": 3.86,
         "tier": "C",
         "views": {
-          "en": 3523,
-          "fr": 1328,
-          "ar": 986
+          "en": 3057,
+          "fr": 1202,
+          "ar": 821
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -22898,14 +23057,14 @@
         }
       },
       "fame": {
-        "score": 4.96,
+        "score": 4.91,
         "tier": "B",
         "views": {
-          "en": 23869,
-          "fr": 27072,
-          "ar": 8814
+          "en": 21520,
+          "fr": 24558,
+          "ar": 7677
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -23180,14 +23339,14 @@
         }
       },
       "fame": {
-        "score": 2.43,
+        "score": 2.42,
         "tier": "D",
         "views": {
-          "en": 86,
-          "fr": 81,
+          "en": 85,
+          "fr": 76,
           "ar": 21
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -23782,14 +23941,14 @@
         }
       },
       "fame": {
-        "score": 3.43,
+        "score": 3.44,
         "tier": "C",
         "views": {
           "en": 0,
-          "fr": 967,
-          "ar": 417
+          "fr": 982,
+          "ar": 425
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -23966,14 +24125,14 @@
         }
       },
       "fame": {
-        "score": 3.14,
+        "score": 3.16,
         "tier": "C",
         "views": {
           "en": 0,
-          "fr": 574,
-          "ar": 175
+          "fr": 583,
+          "ar": 189
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -24104,14 +24263,14 @@
         }
       },
       "fame": {
-        "score": 3.77,
+        "score": 3.85,
         "tier": "C",
         "views": {
           "en": 0,
-          "fr": 3961,
+          "fr": 4668,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -24284,14 +24443,14 @@
         }
       },
       "fame": {
-        "score": 3.09,
+        "score": 3.18,
         "tier": "C",
         "views": {
           "en": 0,
-          "fr": 320,
-          "ar": 246
+          "fr": 395,
+          "ar": 302
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -24508,14 +24667,14 @@
         }
       },
       "fame": {
-        "score": 3.7,
+        "score": 3.71,
         "tier": "C",
         "views": {
-          "en": 509,
-          "fr": 1387,
+          "en": 514,
+          "fr": 1431,
           "ar": 826
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -24716,11 +24875,11 @@
         "score": 4.28,
         "tier": "C",
         "views": {
-          "en": 2955,
-          "fr": 3621,
-          "ar": 3483
+          "en": 2976,
+          "fr": 3694,
+          "ar": 3515
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -25141,14 +25300,14 @@
         }
       },
       "fame": {
-        "score": 3.93,
+        "score": 3.88,
         "tier": "C",
         "views": {
-          "en": 733,
-          "fr": 3065,
-          "ar": 1042
+          "en": 703,
+          "fr": 2666,
+          "ar": 948
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -25621,14 +25780,14 @@
         }
       },
       "fame": {
-        "score": 4.09,
+        "score": 4.08,
         "tier": "C",
         "views": {
-          "en": 1422,
-          "fr": 1722,
-          "ar": 2722
+          "en": 1375,
+          "fr": 1618,
+          "ar": 2707
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -26026,14 +26185,14 @@
         }
       },
       "fame": {
-        "score": 3.28,
+        "score": 3.22,
         "tier": "C",
         "views": {
-          "en": 353,
-          "fr": 888,
-          "ar": 72
+          "en": 340,
+          "fr": 755,
+          "ar": 67
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -26270,14 +26429,14 @@
         }
       },
       "fame": {
-        "score": 2.69,
+        "score": 2.71,
         "tier": "D",
         "views": {
-          "en": 150,
-          "fr": 158,
-          "ar": 35
+          "en": 152,
+          "fr": 167,
+          "ar": 36
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -26367,7 +26526,7 @@
           "clubName": "Espérance Sportive de Tunis",
           "from": 2024,
           "to": null,
-          "apps": 54,
+          "apps": 55,
           "goals": 6,
           "loan": false
         }
@@ -26468,7 +26627,7 @@
         },
         "history": {
           "source": "enwiki",
-          "retrievedAt": "2026-12-25",
+          "retrievedAt": "2027-01-02",
           "ref": "Hamza Jelassi",
           "confidence": "low",
           "agreeing": [
@@ -26502,14 +26661,14 @@
         }
       },
       "fame": {
-        "score": 4.26,
+        "score": 4.23,
         "tier": "C",
         "views": {
-          "en": 2420,
-          "fr": 5888,
-          "ar": 2351
+          "en": 2192,
+          "fr": 5526,
+          "ar": 2231
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -26671,14 +26830,14 @@
         }
       },
       "fame": {
-        "score": 2.85,
-        "tier": "D",
+        "score": 3.04,
+        "tier": "C",
         "views": {
-          "en": 1,
-          "fr": 470,
+          "en": 62,
+          "fr": 683,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -26894,14 +27053,14 @@
         }
       },
       "fame": {
-        "score": 4.12,
+        "score": 4.1,
         "tier": "C",
         "views": {
-          "en": 1846,
-          "fr": 1271,
-          "ar": 3114
+          "en": 1731,
+          "fr": 1218,
+          "ar": 3037
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -26973,7 +27132,7 @@
           "clubName": "Espérance Sportive de Tunis",
           "from": 2026,
           "to": null,
-          "apps": 35,
+          "apps": 36,
           "goals": 3,
           "loan": false
         }
@@ -27077,7 +27236,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-11-03",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-26",
           "ref": "Hamza Rafia",
           "confidence": "high",
           "agreeing": [
@@ -27089,8 +27248,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-22",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-26",
           "ref": "Hamza Rafia",
           "confidence": "medium",
           "agreeing": [
@@ -27111,7 +27270,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-22",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-26",
           "ref": "Hamza Rafia",
           "confidence": "high",
           "agreeing": [
@@ -27131,14 +27290,14 @@
         }
       },
       "fame": {
-        "score": 4.67,
+        "score": 4.64,
         "tier": "B",
         "views": {
-          "en": 7334,
-          "fr": 17960,
-          "ar": 4024
+          "en": 6840,
+          "fr": 16902,
+          "ar": 3710
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -27330,14 +27489,14 @@
         }
       },
       "fame": {
-        "score": 3.32,
+        "score": 3.24,
         "tier": "C",
         "views": {
-          "en": 350,
-          "fr": 998,
-          "ar": 75
+          "en": 299,
+          "fr": 783,
+          "ar": 83
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -27538,14 +27697,14 @@
         }
       },
       "fame": {
-        "score": 5.72,
+        "score": 5.63,
         "tier": "A",
         "views": {
-          "en": 236501,
-          "fr": 131458,
-          "ar": 29041
+          "en": 215081,
+          "fr": 101268,
+          "ar": 20557
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -27735,14 +27894,14 @@
         }
       },
       "fame": {
-        "score": 3.71,
+        "score": 3.72,
         "tier": "C",
         "views": {
-          "en": 4886,
+          "en": 4934,
           "fr": 0,
-          "ar": 80
+          "ar": 88
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -28559,14 +28718,14 @@
         }
       },
       "fame": {
-        "score": 4.11,
+        "score": 4.12,
         "tier": "C",
         "views": {
-          "en": 886,
-          "fr": 4771,
-          "ar": 1641
+          "en": 882,
+          "fr": 4780,
+          "ar": 1668
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -28802,14 +28961,14 @@
         }
       },
       "fame": {
-        "score": 3.08,
+        "score": 3.11,
         "tier": "C",
         "views": {
-          "en": 489,
+          "en": 475,
           "fr": 0,
-          "ar": 235
+          "ar": 267
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -28829,7 +28988,7 @@
       "clubId": "al-quwa-al-jawiya",
       "caps": 15,
       "goals": 2,
-      "capsAsOf": "2025-12-25",
+      "capsAsOf": "2025-12-30",
       "history": [
         {
           "clubId": "esperance-sportive-de-tunis",
@@ -28908,8 +29067,8 @@
           "clubName": "Al-Quwa Al-Jawiya",
           "from": 2025,
           "to": null,
-          "apps": 49,
-          "goals": 11,
+          "apps": 50,
+          "goals": 12,
           "loan": false
         }
       ],
@@ -29012,7 +29171,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2025-12-25",
+          "asOf": "2025-12-30",
           "ref": "Haythem Jouini",
           "confidence": "high",
           "agreeing": [
@@ -29022,36 +29181,36 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-26",
-          "asOf": "2025-12-25",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2025-12-30",
           "ref": "Haythem Jouini",
           "confidence": "low",
           "agreeing": [
             "frwiki"
           ],
-          "confidenceNote": "one source, as of 2025-12-25"
+          "confidenceNote": "one source, as of 2025-12-30"
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-26",
-          "asOf": "2025-12-25",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2025-12-30",
           "ref": "Haythem Jouini",
           "confidence": "low",
           "agreeing": [
             "frwiki"
           ],
-          "confidenceNote": "one source, as of 2025-12-25"
+          "confidenceNote": "one source, as of 2025-12-30"
         },
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2025-12-25",
+          "asOf": "2025-12-30",
           "ref": "Haythem Jouini",
           "confidence": "low",
           "agreeing": [
             "frwiki"
           ],
-          "confidenceNote": "one source, as of 2025-12-25"
+          "confidenceNote": "one source, as of 2025-12-30"
         },
         "photo": {
           "source": "commons",
@@ -29068,11 +29227,11 @@
         "score": 3.91,
         "tier": "C",
         "views": {
-          "en": 2237,
-          "fr": 2115,
-          "ar": 879
+          "en": 2258,
+          "fr": 2131,
+          "ar": 920
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -29271,14 +29430,14 @@
         }
       },
       "fame": {
-        "score": 2.86,
+        "score": 2.92,
         "tier": "D",
         "views": {
-          "en": 333,
+          "en": 357,
           "fr": 0,
-          "ar": 128
+          "ar": 159
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -29470,14 +29629,14 @@
         }
       },
       "fame": {
-        "score": 3.21,
+        "score": 3.22,
         "tier": "C",
         "views": {
-          "en": 469,
-          "fr": 511,
-          "ar": 128
+          "en": 464,
+          "fr": 507,
+          "ar": 144
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -29499,7 +29658,7 @@
       "clubId": "esperance-sportive-de-tunis",
       "caps": 21,
       "goals": 7,
-      "capsAsOf": "2026-12-22",
+      "capsAsOf": "2026-12-26",
       "history": [
         {
           "clubId": null,
@@ -29560,7 +29719,7 @@
           "clubName": "Espérance Sportive de Tunis",
           "from": 2026,
           "to": null,
-          "apps": 12,
+          "apps": 13,
           "goals": 5,
           "loan": false
         }
@@ -29664,7 +29823,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-26",
           "ref": "Hazem Mastouri",
           "confidence": "high",
           "agreeing": [
@@ -29675,8 +29834,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-22",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-26",
           "ref": "Hazem Mastouri",
           "confidence": "medium",
           "agreeing": [
@@ -29686,8 +29845,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-22",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-26",
           "ref": "Hazem Mastouri",
           "confidence": "medium",
           "agreeing": [
@@ -29698,7 +29857,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-26",
           "ref": "Hazem Mastouri",
           "confidence": "medium",
           "agreeing": [
@@ -29718,14 +29877,14 @@
         }
       },
       "fame": {
-        "score": 4.86,
+        "score": 4.75,
         "tier": "B",
         "views": {
-          "en": 28409,
-          "fr": 22700,
-          "ar": 3383
+          "en": 24100,
+          "fr": 16157,
+          "ar": 2538
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -30234,11 +30393,11 @@
         "score": 2.72,
         "tier": "D",
         "views": {
-          "en": 377,
+          "en": 364,
           "fr": 0,
-          "ar": 47
+          "ar": 54
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -30646,14 +30805,14 @@
         }
       },
       "fame": {
-        "score": 3.21,
+        "score": 3.24,
         "tier": "C",
         "views": {
           "en": 0,
-          "fr": 1078,
+          "fr": 1145,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -30818,11 +30977,11 @@
         "score": 2.31,
         "tier": "D",
         "views": {
-          "en": 139,
+          "en": 136,
           "fr": 0,
           "ar": 22
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -30986,14 +31145,14 @@
         }
       },
       "fame": {
-        "score": 3.36,
+        "score": 3.37,
         "tier": "C",
         "views": {
-          "en": 668,
+          "en": 654,
           "fr": 0,
-          "ar": 544
+          "ar": 556
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -31174,14 +31333,14 @@
         }
       },
       "fame": {
-        "score": 2.75,
+        "score": 2.72,
         "tier": "D",
         "views": {
-          "en": 275,
+          "en": 266,
           "fr": 0,
-          "ar": 94
+          "ar": 85
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -31195,8 +31354,8 @@
       "position": "forward",
       "positionDetail": "Winger",
       "birthDate": "1996-01-01",
-      "birthPlace": null,
-      "birthCountry": null,
+      "birthPlace": "Tunisia",
+      "birthCountry": "TN",
       "governorate": null,
       "clubId": "al-mina-a-sc",
       "caps": 0,
@@ -31280,8 +31439,8 @@
           "clubName": "Al-Mina'a SC",
           "from": 2026,
           "to": null,
-          "apps": null,
-          "goals": null,
+          "apps": 17,
+          "goals": 1,
           "loan": false
         }
       ],
@@ -31336,6 +31495,16 @@
             "wikidata"
           ]
         },
+        "birthPlace": {
+          "source": "wikidata",
+          "retrievedAt": "2027-01-02",
+          "ref": "P19 Q140639948",
+          "confidence": "low",
+          "agreeing": [
+            "wikidata"
+          ],
+          "confidenceNote": "born in Tunisia, town unknown"
+        },
         "clubId": {
           "source": "enwiki",
           "retrievedAt": "2026-10-04",
@@ -31348,7 +31517,7 @@
         },
         "history": {
           "source": "enwiki",
-          "retrievedAt": "2026-10-04",
+          "retrievedAt": "2027-01-02",
           "ref": "Houssem Habbassi",
           "confidence": "low",
           "agreeing": [
@@ -31378,14 +31547,14 @@
         }
       },
       "fame": {
-        "score": 2.38,
+        "score": 2.43,
         "tier": "D",
         "views": {
-          "en": 238,
+          "en": 266,
           "fr": 0,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -31531,14 +31700,14 @@
         }
       },
       "fame": {
-        "score": 3.05,
+        "score": 3.02,
         "tier": "C",
         "views": {
           "en": 0,
-          "fr": 750,
+          "fr": 704,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -31719,14 +31888,14 @@
         }
       },
       "fame": {
-        "score": 4.13,
+        "score": 4.03,
         "tier": "C",
         "views": {
-          "en": 8089,
-          "fr": 184,
-          "ar": 1755
+          "en": 5747,
+          "fr": 327,
+          "ar": 1464
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -31746,7 +31915,7 @@
       "clubId": "leyton-orient-f-c",
       "caps": 2,
       "goals": 0,
-      "capsAsOf": "2026-12-23",
+      "capsAsOf": "2026-12-27",
       "history": [
         {
           "clubId": "ipswich-town-f-c",
@@ -31798,8 +31967,8 @@
           "clubName": "Leyton Orient F.C.",
           "from": 2025,
           "to": null,
-          "apps": 53,
-          "goals": 8,
+          "apps": 55,
+          "goals": 9,
           "loan": false
         }
       ],
@@ -31892,7 +32061,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-31",
-          "asOf": "2026-12-23",
+          "asOf": "2026-12-27",
           "ref": "Idris El Mizouni",
           "confidence": "high",
           "agreeing": [
@@ -31902,8 +32071,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-23",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Idris El Mizouni",
           "confidence": "high",
           "agreeing": [
@@ -31913,8 +32082,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-23",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Idris El Mizouni",
           "confidence": "medium",
           "agreeing": [
@@ -31925,7 +32094,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-23",
+          "asOf": "2026-12-27",
           "ref": "Idris El Mizouni",
           "confidence": "medium",
           "agreeing": [
@@ -31945,14 +32114,14 @@
         }
       },
       "fame": {
-        "score": 4.11,
+        "score": 4.09,
         "tier": "C",
         "views": {
-          "en": 9869,
-          "fr": 1369,
-          "ar": 297
+          "en": 9990,
+          "fr": 1187,
+          "ar": 210
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -32164,14 +32333,14 @@
         }
       },
       "fame": {
-        "score": 3.48,
+        "score": 3.49,
         "tier": "C",
         "views": {
-          "en": 506,
-          "fr": 1048,
-          "ar": 325
+          "en": 502,
+          "fr": 1077,
+          "ar": 327
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -32575,14 +32744,14 @@
         }
       },
       "fame": {
-        "score": 3.35,
+        "score": 3.36,
         "tier": "C",
         "views": {
-          "en": 794,
-          "fr": 540,
-          "ar": 209
+          "en": 828,
+          "fr": 543,
+          "ar": 217
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -32985,14 +33154,14 @@
         }
       },
       "fame": {
-        "score": 5.27,
+        "score": 5.07,
         "tier": "A",
         "views": {
-          "en": 44087,
-          "fr": 75398,
-          "ar": 9107
+          "en": 34703,
+          "fr": 46692,
+          "ar": 4396
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -33229,11 +33398,11 @@
         "score": 3.5,
         "tier": "C",
         "views": {
-          "en": 496,
-          "fr": 996,
-          "ar": 382
+          "en": 482,
+          "fr": 1036,
+          "ar": 368
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -33253,7 +33422,7 @@
       "clubId": "gamba-osaka",
       "caps": 17,
       "goals": 2,
-      "capsAsOf": "2026-12-23",
+      "capsAsOf": "2026-12-27",
       "history": [
         {
           "clubId": "etoile-sportive-du-sahel",
@@ -33323,8 +33492,8 @@
           "clubName": "Gamba Osaka",
           "from": 2022,
           "to": null,
-          "apps": 132,
-          "goals": 30,
+          "apps": 133,
+          "goals": 31,
           "loan": false
         }
       ],
@@ -33416,7 +33585,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-23",
+          "asOf": "2026-12-27",
           "ref": "Issam Jebali",
           "confidence": "high",
           "agreeing": [
@@ -33427,8 +33596,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-23",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Issam Jebali",
           "confidence": "high",
           "agreeing": [
@@ -33438,8 +33607,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-23",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Issam Jebali",
           "confidence": "medium",
           "agreeing": [
@@ -33450,7 +33619,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-23",
+          "asOf": "2026-12-27",
           "ref": "Issam Jebali",
           "confidence": "high",
           "agreeing": [
@@ -33460,14 +33629,14 @@
         }
       },
       "fame": {
-        "score": 4.69,
+        "score": 4.68,
         "tier": "B",
         "views": {
-          "en": 21459,
-          "fr": 6495,
-          "ar": 5779
+          "en": 21082,
+          "fr": 6314,
+          "ar": 5729
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -33888,14 +34057,14 @@
         }
       },
       "fame": {
-        "score": 3.05,
+        "score": 3.1,
         "tier": "C",
         "views": {
-          "en": 573,
-          "fr": 359,
+          "en": 602,
+          "fr": 445,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -34476,14 +34645,14 @@
         }
       },
       "fame": {
-        "score": 2.72,
+        "score": 2.73,
         "tier": "D",
         "views": {
-          "en": 129,
-          "fr": 206,
+          "en": 128,
+          "fr": 214,
           "ar": 27
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -34683,14 +34852,14 @@
         }
       },
       "fame": {
-        "score": 3.4,
+        "score": 3.37,
         "tier": "C",
         "views": {
-          "en": 602,
-          "fr": 694,
-          "ar": 294
+          "en": 563,
+          "fr": 667,
+          "ar": 264
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -35105,14 +35274,14 @@
         }
       },
       "fame": {
-        "score": 3.99,
+        "score": 4.01,
         "tier": "C",
         "views": {
-          "en": 8110,
-          "fr": 809,
-          "ar": 165
+          "en": 8610,
+          "fr": 784,
+          "ar": 161
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -35278,11 +35447,11 @@
         "score": 3.2,
         "tier": "C",
         "views": {
-          "en": 1365,
+          "en": 1332,
           "fr": 0,
-          "ar": 78
+          "ar": 81
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -36119,10 +36288,10 @@
       "birthPlace": "Milan",
       "birthCountry": "IT",
       "governorate": null,
-      "clubId": "a-s-d-albalonga",
+      "clubId": "anzio",
       "caps": 2,
       "goals": 0,
-      "capsAsOf": "2026-12-20",
+      "capsAsOf": "2026-12-27",
       "history": [
         {
           "clubId": "palermo-f-c",
@@ -36138,7 +36307,7 @@
           "clubName": "Calcio Foggia 1920",
           "from": 2010,
           "to": 2011,
-          "apps": 28,
+          "apps": 32,
           "goals": 4,
           "loan": true
         },
@@ -36281,9 +36450,18 @@
           "clubId": "a-s-d-albalonga",
           "clubName": "A.S.D. Albalonga",
           "from": 2026,
-          "to": null,
+          "to": 2026,
           "apps": 18,
           "goals": 3,
+          "loan": false
+        },
+        {
+          "clubId": null,
+          "clubName": "Atletico Ardea",
+          "from": 2026,
+          "to": null,
+          "apps": 0,
+          "goals": 0,
           "loan": false
         }
       ],
@@ -36374,20 +36552,19 @@
           "confidenceNote": "one source, precise (P36)"
         },
         "clubId": {
-          "source": "frwiki",
-          "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-20",
+          "source": "enwiki",
+          "retrievedAt": "2027-01-02",
           "ref": "Karim Laribi",
-          "confidence": "medium",
+          "confidence": "low",
           "agreeing": [
-            "frwiki"
+            "enwiki"
           ],
-          "confidenceNote": "one fresh source; the others are explained by their dates"
+          "confidenceNote": "one undated source"
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-20",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Karim Laribi",
           "confidence": "medium",
           "agreeing": [
@@ -36397,8 +36574,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-20",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Karim Laribi",
           "confidence": "medium",
           "agreeing": [
@@ -36409,7 +36586,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-20",
+          "asOf": "2026-12-27",
           "ref": "Karim Laribi",
           "confidence": "medium",
           "agreeing": [
@@ -36429,14 +36606,14 @@
         }
       },
       "fame": {
-        "score": 3.58,
+        "score": 3.56,
         "tier": "C",
         "views": {
-          "en": 1273,
-          "fr": 1292,
-          "ar": 205
+          "en": 1222,
+          "fr": 1198,
+          "ar": 190
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -36683,14 +36860,14 @@
         }
       },
       "fame": {
-        "score": 3.8,
+        "score": 3.81,
         "tier": "C",
         "views": {
-          "en": 1122,
-          "fr": 2456,
-          "ar": 491
+          "en": 1164,
+          "fr": 2482,
+          "ar": 532
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -37646,14 +37823,14 @@
         }
       },
       "fame": {
-        "score": 2.98,
+        "score": 2.96,
         "tier": "D",
         "views": {
-          "en": 210,
-          "fr": 207,
-          "ar": 141
+          "en": 211,
+          "fr": 206,
+          "ar": 132
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -37847,14 +38024,14 @@
         }
       },
       "fame": {
-        "score": 5.1,
+        "score": 5.11,
         "tier": "A",
         "views": {
-          "en": 64277,
-          "fr": 34726,
-          "ar": 3147
+          "en": 63513,
+          "fr": 37046,
+          "ar": 3296
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -38238,14 +38415,14 @@
         }
       },
       "fame": {
-        "score": 3.64,
+        "score": 3.65,
         "tier": "C",
         "views": {
-          "en": 718,
-          "fr": 1436,
-          "ar": 496
+          "en": 667,
+          "fr": 1444,
+          "ar": 554
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -38471,14 +38648,14 @@
         }
       },
       "fame": {
-        "score": 3.11,
+        "score": 3.12,
         "tier": "C",
         "views": {
-          "en": 383,
+          "en": 385,
           "fr": 0,
-          "ar": 302
+          "ar": 314
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -38917,14 +39094,14 @@
         }
       },
       "fame": {
-        "score": 3.86,
+        "score": 3.84,
         "tier": "C",
         "views": {
-          "en": 1568,
-          "fr": 3228,
-          "ar": 300
+          "en": 1533,
+          "fr": 3011,
+          "ar": 290
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -39542,14 +39719,14 @@
         }
       },
       "fame": {
-        "score": 3.56,
+        "score": 3.58,
         "tier": "C",
         "views": {
-          "en": 2549,
+          "en": 2659,
           "fr": 0,
-          "ar": 374
+          "ar": 385
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -39722,14 +39899,14 @@
         }
       },
       "fame": {
-        "score": 4.85,
+        "score": 4.86,
         "tier": "B",
         "views": {
-          "en": 29021,
-          "fr": 23014,
-          "ar": 2400
+          "en": 30143,
+          "fr": 23372,
+          "ar": 2421
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -39916,14 +40093,14 @@
         }
       },
       "fame": {
-        "score": 2.75,
+        "score": 2.76,
         "tier": "D",
         "views": {
           "en": 0,
-          "fr": 220,
-          "ar": 76
+          "fr": 219,
+          "ar": 81
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -40146,14 +40323,14 @@
         }
       },
       "fame": {
-        "score": 3.77,
+        "score": 3.78,
         "tier": "C",
         "views": {
           "en": 0,
-          "fr": 2537,
-          "ar": 711
+          "fr": 2573,
+          "ar": 717
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -40590,14 +40767,14 @@
         }
       },
       "fame": {
-        "score": 3.16,
+        "score": 3.15,
         "tier": "C",
         "views": {
-          "en": 294,
-          "fr": 350,
-          "ar": 208
+          "en": 266,
+          "fr": 345,
+          "ar": 209
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -40609,7 +40786,7 @@
       "nameFrench": "Mahmoud Ghorbel",
       "aliases": [],
       "position": "defender",
-      "positionDetail": "Défenseur",
+      "positionDetail": "Latéral droit",
       "birthDate": "2003-12-31",
       "birthPlace": "Sfax",
       "birthCountry": "TN",
@@ -40617,14 +40794,14 @@
       "clubId": "us-monastir",
       "caps": 3,
       "goals": 0,
-      "capsAsOf": "2026-07-31",
+      "capsAsOf": "2026-12-30",
       "history": [
         {
           "clubId": "cs-sfaxien",
           "clubName": "CS Sfaxien",
           "from": 2021,
           "to": 2024,
-          "apps": 40,
+          "apps": 41,
           "goals": 0,
           "loan": false
         },
@@ -40633,7 +40810,7 @@
           "clubName": "US Monastir",
           "from": 2024,
           "to": null,
-          "apps": 40,
+          "apps": 51,
           "goals": 4,
           "loan": false
         },
@@ -40642,7 +40819,7 @@
           "clubName": "FC Sheriff Tiraspol",
           "from": 2026,
           "to": 2026,
-          "apps": 0,
+          "apps": 9,
           "goals": 0,
           "loan": true
         }
@@ -40700,7 +40877,7 @@
         },
         "positionDetail": {
           "source": "frwiki",
-          "retrievedAt": "2026-10-04",
+          "retrievedAt": "2027-01-02",
           "ref": "Mahmoud Ghorbel",
           "confidence": "high",
           "agreeing": [
@@ -40731,7 +40908,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-07-31",
+          "asOf": "2026-12-30",
           "ref": "Mahmoud Ghorbel",
           "confidence": "medium",
           "agreeing": [
@@ -40741,8 +40918,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-10-04",
-          "asOf": "2026-07-31",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-30",
           "ref": "Mahmoud Ghorbel",
           "confidence": "medium",
           "agreeing": [
@@ -40752,8 +40929,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-10-04",
-          "asOf": "2026-07-31",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-30",
           "ref": "Mahmoud Ghorbel",
           "confidence": "medium",
           "agreeing": [
@@ -40764,7 +40941,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-07-31",
+          "asOf": "2026-12-30",
           "ref": "Mahmoud Ghorbel",
           "confidence": "medium",
           "agreeing": [
@@ -40778,10 +40955,10 @@
         "tier": "C",
         "views": {
           "en": 0,
-          "fr": 956,
-          "ar": 122
+          "fr": 947,
+          "ar": 132
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -41016,11 +41193,11 @@
         "score": 3.36,
         "tier": "C",
         "views": {
-          "en": 476,
-          "fr": 633,
-          "ar": 289
+          "en": 459,
+          "fr": 637,
+          "ar": 285
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -41211,14 +41388,14 @@
         }
       },
       "fame": {
-        "score": 2.73,
+        "score": 2.71,
         "tier": "D",
         "views": {
-          "en": 424,
+          "en": 397,
           "fr": 0,
-          "ar": 37
+          "ar": 38
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -41335,8 +41512,8 @@
           "clubName": "Al-Mina'a SC",
           "from": 2026,
           "to": null,
-          "apps": null,
-          "goals": null,
+          "apps": 17,
+          "goals": 0,
           "loan": false
         }
       ],
@@ -41433,7 +41610,7 @@
         },
         "history": {
           "source": "enwiki",
-          "retrievedAt": "2026-10-04",
+          "retrievedAt": "2027-01-02",
           "ref": "Malek Miladi",
           "confidence": "low",
           "agreeing": [
@@ -41463,14 +41640,14 @@
         }
       },
       "fame": {
-        "score": 3.27,
+        "score": 3.28,
         "tier": "C",
         "views": {
-          "en": 826,
+          "en": 858,
           "fr": 0,
-          "ar": 347
+          "ar": 356
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -41670,14 +41847,14 @@
         }
       },
       "fame": {
-        "score": 3.51,
+        "score": 3.5,
         "tier": "C",
         "views": {
-          "en": 425,
-          "fr": 1183,
-          "ar": 340
+          "en": 402,
+          "fr": 1184,
+          "ar": 329
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -41878,14 +42055,14 @@
         }
       },
       "fame": {
-        "score": 2.77,
+        "score": 2.78,
         "tier": "D",
         "views": {
-          "en": 519,
+          "en": 514,
           "fr": 0,
-          "ar": 23
+          "ar": 27
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -42113,14 +42290,14 @@
         }
       },
       "fame": {
-        "score": 3.95,
+        "score": 3.89,
         "tier": "C",
         "views": {
-          "en": 4726,
-          "fr": 1590,
-          "ar": 622
+          "en": 3972,
+          "fr": 1682,
+          "ar": 402
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -42279,11 +42456,11 @@
         "score": 2.51,
         "tier": "D",
         "views": {
-          "en": 292,
+          "en": 284,
           "fr": 0,
-          "ar": 10
+          "ar": 12
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -42702,7 +42879,7 @@
         },
         "photo": {
           "source": "commons",
-          "retrievedAt": "2026-12-26",
+          "retrievedAt": "2027-01-02",
           "ref": "File:Wiki medi nafti presentación.webp",
           "confidence": "low",
           "agreeing": [
@@ -42916,14 +43093,14 @@
         }
       },
       "fame": {
-        "score": 2.71,
+        "score": 2.74,
         "tier": "D",
         "views": {
           "en": 0,
-          "fr": 226,
-          "ar": 59
+          "fr": 231,
+          "ar": 67
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -43139,7 +43316,7 @@
       "clubId": "fc-cska-1948-sofia",
       "caps": 2,
       "goals": 0,
-      "capsAsOf": "2026-12-13",
+      "capsAsOf": "2026-12-27",
       "history": [
         {
           "clubId": "club-africain",
@@ -43200,7 +43377,7 @@
           "clubName": "FC CSKA 1948 Sofia",
           "from": 2026,
           "to": null,
-          "apps": 19,
+          "apps": 20,
           "goals": 2,
           "loan": false
         }
@@ -43293,7 +43470,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-31",
-          "asOf": "2026-12-13",
+          "asOf": "2026-12-27",
           "ref": "Moataz Zemzemi",
           "confidence": "high",
           "agreeing": [
@@ -43304,8 +43481,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-13",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Moataz Zemzemi",
           "confidence": "medium",
           "agreeing": [
@@ -43315,8 +43492,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-13",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Moataz Zemzemi",
           "confidence": "high",
           "agreeing": [
@@ -43328,7 +43505,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-13",
+          "asOf": "2026-12-27",
           "ref": "Moataz Zemzemi",
           "confidence": "high",
           "agreeing": [
@@ -43338,14 +43515,14 @@
         }
       },
       "fame": {
-        "score": 4.1,
+        "score": 4.15,
         "tier": "C",
         "views": {
-          "en": 2602,
-          "fr": 4625,
-          "ar": 1056
+          "en": 2835,
+          "fr": 5153,
+          "ar": 1155
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -43788,14 +43965,14 @@
         }
       },
       "fame": {
-        "score": 4.04,
+        "score": 4.02,
         "tier": "C",
         "views": {
-          "en": 1320,
-          "fr": 2878,
-          "ar": 1771
+          "en": 1246,
+          "fr": 2772,
+          "ar": 1690
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -43805,17 +43982,19 @@
       "nameLatin": "Moez Haj Ali",
       "nameArabic": "معز الحاج علي",
       "nameFrench": "Moez Haj Ali",
-      "aliases": [],
+      "aliases": [
+        "Moez Hadj Ali"
+      ],
       "position": "midfielder",
-      "positionDetail": "Milieu défensif",
+      "positionDetail": "Defensive midfielder",
       "birthDate": "1999-08-09",
-      "birthPlace": null,
-      "birthCountry": null,
-      "governorate": null,
+      "birthPlace": "Tunis",
+      "birthCountry": "TN",
+      "governorate": "tunis",
       "clubId": "esperance-sportive-de-tunis",
       "caps": 1,
       "goals": 0,
-      "capsAsOf": "2026-12-22",
+      "capsAsOf": "2026-12-26",
       "history": [
         {
           "clubId": "club-africain",
@@ -43858,14 +44037,14 @@
           "clubName": "Espérance Sportive de Tunis",
           "from": 2026,
           "to": null,
-          "apps": 35,
+          "apps": 36,
           "goals": 3,
           "loan": false
         }
       ],
       "photo": null,
       "wiki": {
-        "en": null,
+        "en": "Moez Hadj Ali",
         "fr": "Moez Haj Ali",
         "ar": "معز الحاج علي"
       },
@@ -43878,11 +44057,12 @@
           "source": "wikidata",
           "retrievedAt": "2026-10-04",
           "ref": "label Q141159171",
-          "confidence": "high",
+          "confidence": "medium",
           "agreeing": [
             "wikidata",
             "frwiki"
-          ]
+          ],
+          "confidenceNote": "majority; enwiki Moez Hadj Ali (undated) differs"
         },
         "nameArabic": {
           "source": "wikidata",
@@ -43901,55 +44081,79 @@
           "confidence": "high",
           "agreeing": [
             "wikidata",
+            "enwiki",
             "frwiki"
           ]
         },
         "position": {
-          "source": "frwiki",
-          "retrievedAt": "2026-10-04",
-          "ref": "Moez Haj Ali",
+          "source": "enwiki",
+          "retrievedAt": "2027-01-02",
+          "ref": "Moez Hadj Ali",
           "confidence": "high",
           "agreeing": [
+            "enwiki",
             "frwiki",
             "wikidata"
           ]
         },
         "positionDetail": {
-          "source": "frwiki",
-          "retrievedAt": "2026-10-04",
-          "ref": "Moez Haj Ali",
+          "source": "enwiki",
+          "retrievedAt": "2027-01-02",
+          "ref": "Moez Hadj Ali",
           "confidence": "high",
           "agreeing": [
+            "enwiki",
             "frwiki",
             "wikidata"
           ]
         },
+        "birthPlace": {
+          "source": "wikidata",
+          "retrievedAt": "2027-01-02",
+          "ref": "P19 Q141159171",
+          "confidence": "medium",
+          "agreeing": [
+            "wikidata"
+          ],
+          "confidenceNote": "one source, precise (P36)"
+        },
+        "governorate": {
+          "source": "wikidata",
+          "retrievedAt": "2027-01-02",
+          "ref": "P19/P131 Q141159171",
+          "confidence": "medium",
+          "agreeing": [
+            "wikidata"
+          ],
+          "confidenceNote": "one source, precise (P36)"
+        },
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-26",
           "ref": "Moez Haj Ali",
           "confidence": "high",
           "agreeing": [
+            "enwiki",
             "frwiki",
             "frwiki-squad"
           ]
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-22",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-26",
           "ref": "Moez Haj Ali",
-          "confidence": "medium",
+          "confidence": "high",
           "agreeing": [
+            "enwiki",
             "frwiki"
-          ],
-          "confidenceNote": "one fresh source"
+          ]
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-22",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-26",
           "ref": "Moez Haj Ali",
           "confidence": "medium",
           "agreeing": [
@@ -43960,7 +44164,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-26",
           "ref": "Moez Haj Ali",
           "confidence": "medium",
           "agreeing": [
@@ -43970,14 +44174,14 @@
         }
       },
       "fame": {
-        "score": 3.22,
+        "score": 3.34,
         "tier": "C",
         "views": {
           "en": 0,
-          "fr": 971,
-          "ar": 67
+          "fr": 1194,
+          "ar": 132
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -44380,14 +44584,14 @@
         }
       },
       "fame": {
-        "score": 3.17,
+        "score": 3.2,
         "tier": "C",
         "views": {
-          "en": 388,
-          "fr": 542,
-          "ar": 95
+          "en": 393,
+          "fr": 569,
+          "ar": 112
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -44407,7 +44611,7 @@
       "clubId": "cr-belouizdad",
       "caps": 2,
       "goals": 0,
-      "capsAsOf": "2026-12-22",
+      "capsAsOf": "2026-12-30",
       "history": [
         {
           "clubId": "as-soliman",
@@ -44572,7 +44776,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-22",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-30",
           "ref": "Mohamed Ali Ben Hammouda (football, 1998)",
           "confidence": "high",
           "agreeing": [
@@ -44584,7 +44788,7 @@
         "history": {
           "source": "frwiki",
           "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-30",
           "ref": "Mohamed Ali Ben Hammouda (football, 1998)",
           "confidence": "medium",
           "agreeing": [
@@ -44594,8 +44798,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-22",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-30",
           "ref": "Mohamed Ali Ben Hammouda (football, 1998)",
           "confidence": "high",
           "agreeing": [
@@ -44607,7 +44811,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-30",
           "ref": "Mohamed Ali Ben Hammouda (football, 1998)",
           "confidence": "high",
           "agreeing": [
@@ -44627,14 +44831,14 @@
         }
       },
       "fame": {
-        "score": 4.21,
+        "score": 4.24,
         "tier": "C",
         "views": {
-          "en": 2053,
-          "fr": 5592,
-          "ar": 1941
+          "en": 2221,
+          "fr": 5990,
+          "ar": 2063
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -44848,14 +45052,14 @@
         }
       },
       "fame": {
-        "score": 4.77,
+        "score": 4.69,
         "tier": "B",
         "views": {
-          "en": 15572,
-          "fr": 11961,
-          "ar": 8627
+          "en": 12669,
+          "fr": 9256,
+          "ar": 7585
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -45233,14 +45437,14 @@
         }
       },
       "fame": {
-        "score": 2.47,
+        "score": 2.46,
         "tier": "D",
         "views": {
-          "en": 234,
+          "en": 219,
           "fr": 0,
-          "ar": 20
+          "ar": 22
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -45477,14 +45681,14 @@
         }
       },
       "fame": {
-        "score": 3.74,
+        "score": 3.75,
         "tier": "C",
         "views": {
-          "en": 637,
-          "fr": 1614,
-          "ar": 805
+          "en": 744,
+          "fr": 1599,
+          "ar": 807
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -45858,14 +46062,14 @@
         }
       },
       "fame": {
-        "score": 2.54,
+        "score": 2.56,
         "tier": "D",
         "views": {
           "en": 0,
-          "fr": 230,
+          "fr": 242,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -45889,14 +46093,14 @@
       "clubId": "al-hazem-sc",
       "caps": 17,
       "goals": 0,
-      "capsAsOf": "2026-12-15",
+      "capsAsOf": "2026-12-27",
       "history": [
         {
           "clubId": "esperance-sportive-de-tunis",
           "clubName": "Espérance Sportive de Tunis",
           "from": 2016,
           "to": 2026,
-          "apps": 218,
+          "apps": 220,
           "goals": 6,
           "loan": false
         },
@@ -46027,7 +46231,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-15",
+          "asOf": "2026-12-27",
           "ref": "Mohamed Amine Ben Hmida",
           "confidence": "high",
           "agreeing": [
@@ -46038,8 +46242,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-15",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Mohamed Amine Ben Hmida",
           "confidence": "high",
           "agreeing": [
@@ -46049,8 +46253,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-15",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Mohamed Amine Ben Hmida",
           "confidence": "high",
           "agreeing": [
@@ -46061,7 +46265,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-22",
-          "asOf": "2026-12-15",
+          "asOf": "2026-12-27",
           "ref": "Mohamed Amine Ben Hmida",
           "confidence": "high",
           "agreeing": [
@@ -46085,11 +46289,11 @@
         "score": 4.5,
         "tier": "B",
         "views": {
-          "en": 12679,
-          "fr": 7503,
-          "ar": 2512
+          "en": 12662,
+          "fr": 7570,
+          "ar": 2506
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -46152,7 +46356,7 @@
           "clubName": "Al Watan SC",
           "from": 2025,
           "to": null,
-          "apps": 23,
+          "apps": 24,
           "goals": 0,
           "loan": false
         }
@@ -46265,8 +46469,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-26",
-          "asOf": "2026-12-25",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2027-01-01",
           "ref": "Mohamed Amine Meskini",
           "confidence": "medium",
           "agreeing": [
@@ -46310,14 +46514,14 @@
         }
       },
       "fame": {
-        "score": 3.33,
+        "score": 3.32,
         "tier": "C",
         "views": {
-          "en": 313,
-          "fr": 707,
-          "ar": 249
+          "en": 297,
+          "fr": 701,
+          "ar": 246
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -46541,14 +46745,14 @@
         }
       },
       "fame": {
-        "score": 2.58,
+        "score": 2.61,
         "tier": "D",
         "views": {
           "en": 0,
-          "fr": 251,
+          "fr": 272,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -46570,7 +46774,7 @@
       "clubId": "esperance-sportive-de-tunis",
       "caps": 11,
       "goals": 0,
-      "capsAsOf": "2026-12-22",
+      "capsAsOf": "2026-12-26",
       "history": [
         {
           "clubId": "etoile-sportive-du-sahel",
@@ -46595,7 +46799,7 @@
           "clubName": "Espérance Sportive de Tunis",
           "from": 2026,
           "to": null,
-          "apps": 15,
+          "apps": 16,
           "goals": 1,
           "loan": false
         }
@@ -46688,7 +46892,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-22",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-26",
           "ref": "Mohamed Belhadj Mahmoud",
           "confidence": "high",
           "agreeing": [
@@ -46700,8 +46904,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-22",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-26",
           "ref": "Mohamed Belhadj Mahmoud",
           "confidence": "high",
           "agreeing": [
@@ -46711,8 +46915,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-22",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-26",
           "ref": "Mohamed Belhadj Mahmoud",
           "confidence": "low",
           "agreeing": [
@@ -46724,7 +46928,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-26",
           "ref": "Mohamed Belhadj Mahmoud",
           "confidence": "high",
           "agreeing": [
@@ -46734,14 +46938,14 @@
         }
       },
       "fame": {
-        "score": 4.72,
+        "score": 4.66,
         "tier": "B",
         "views": {
-          "en": 14607,
-          "fr": 15501,
-          "ar": 4792
+          "en": 12727,
+          "fr": 12805,
+          "ar": 4449
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -46923,14 +47127,14 @@
         }
       },
       "fame": {
-        "score": 4.04,
+        "score": 3.88,
         "tier": "C",
         "views": {
-          "en": 3881,
-          "fr": 3009,
-          "ar": 859
+          "en": 2496,
+          "fr": 2153,
+          "ar": 606
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -47115,14 +47319,14 @@
         }
       },
       "fame": {
-        "score": 2.41,
+        "score": 2.39,
         "tier": "D",
         "views": {
-          "en": 146,
+          "en": 148,
           "fr": 0,
-          "ar": 37
+          "ar": 32
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -47330,14 +47534,14 @@
         }
       },
       "fame": {
-        "score": 3.04,
+        "score": 3.05,
         "tier": "C",
         "views": {
-          "en": 820,
+          "en": 837,
           "fr": 0,
-          "ar": 89
+          "ar": 96
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -47523,14 +47727,14 @@
         }
       },
       "fame": {
-        "score": 3.09,
+        "score": 3.11,
         "tier": "C",
         "views": {
           "en": 0,
-          "fr": 502,
-          "ar": 157
+          "fr": 519,
+          "ar": 165
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -47918,14 +48122,14 @@
         }
       },
       "fame": {
-        "score": 2.69,
+        "score": 2.68,
         "tier": "D",
         "views": {
-          "en": 324,
+          "en": 297,
           "fr": 0,
-          "ar": 55
+          "ar": 60
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -47945,7 +48149,7 @@
       "clubId": "esperance-sportive-de-tunis",
       "caps": 40,
       "goals": 3,
-      "capsAsOf": "2026-12-18",
+      "capsAsOf": "2026-12-26",
       "history": [
         {
           "clubId": "sc-freiburg",
@@ -48024,7 +48228,7 @@
           "clubName": "Espérance Sportive de Tunis",
           "from": 2026,
           "to": null,
-          "apps": 23,
+          "apps": 24,
           "goals": 0,
           "loan": false
         }
@@ -48107,7 +48311,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-22",
-          "asOf": "2026-12-18",
+          "asOf": "2026-12-26",
           "ref": "Mohamed Dräger",
           "confidence": "high",
           "agreeing": [
@@ -48119,8 +48323,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-18",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-26",
           "ref": "Mohamed Dräger",
           "confidence": "medium",
           "agreeing": [
@@ -48130,8 +48334,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-18",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-26",
           "ref": "Mohamed Dräger",
           "confidence": "high",
           "agreeing": [
@@ -48143,7 +48347,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-18",
+          "asOf": "2026-12-26",
           "ref": "Mohamed Dräger",
           "confidence": "high",
           "agreeing": [
@@ -48153,14 +48357,14 @@
         }
       },
       "fame": {
-        "score": 4.65,
+        "score": 4.59,
         "tier": "B",
         "views": {
-          "en": 6971,
-          "fr": 16237,
-          "ar": 4531
+          "en": 6705,
+          "fr": 14358,
+          "ar": 3682
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -48409,11 +48613,11 @@
         "score": 3.19,
         "tier": "C",
         "views": {
-          "en": 498,
-          "fr": 582,
-          "ar": 61
+          "en": 530,
+          "fr": 553,
+          "ar": 59
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -48608,11 +48812,11 @@
         "score": 3.63,
         "tier": "C",
         "views": {
-          "en": 652,
-          "fr": 1063,
-          "ar": 672
+          "en": 569,
+          "fr": 1066,
+          "ar": 700
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -48757,14 +48961,14 @@
         }
       },
       "fame": {
-        "score": 3.04,
+        "score": 3.03,
         "tier": "C",
         "views": {
-          "en": 1030,
+          "en": 1007,
           "fr": 0,
-          "ar": 20
+          "ar": 22
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -48900,14 +49104,14 @@
         }
       },
       "fame": {
-        "score": 2.75,
+        "score": 2.81,
         "tier": "D",
         "views": {
-          "en": 555,
+          "en": 641,
           "fr": 0,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -49123,14 +49327,14 @@
         }
       },
       "fame": {
-        "score": 2.83,
+        "score": 2.87,
         "tier": "D",
         "views": {
           "en": 0,
-          "fr": 129,
-          "ar": 163
+          "fr": 143,
+          "ar": 174
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -49316,14 +49520,14 @@
         }
       },
       "fame": {
-        "score": 3.76,
+        "score": 3.79,
         "tier": "C",
         "views": {
-          "en": 3400,
+          "en": 3748,
           "fr": 0,
-          "ar": 785
+          "ar": 823
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -49680,14 +49884,14 @@
         }
       },
       "fame": {
-        "score": 3.47,
+        "score": 3.46,
         "tier": "C",
         "views": {
-          "en": 629,
+          "en": 611,
           "fr": 1387,
-          "ar": 69
+          "ar": 66
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -49853,11 +50057,11 @@
         "score": 3.58,
         "tier": "C",
         "views": {
-          "en": 1498,
+          "en": 1539,
           "fr": 0,
-          "ar": 767
+          "ar": 755
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -50107,14 +50311,14 @@
         }
       },
       "fame": {
-        "score": 3.14,
+        "score": 3.1,
         "tier": "C",
         "views": {
-          "en": 668,
+          "en": 616,
           "fr": 0,
-          "ar": 233
+          "ar": 214
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -50810,8 +51014,8 @@
           "loan": false
         },
         {
-          "clubId": null,
-          "clubName": "Al-Shabab Riyad",
+          "clubId": "al-shabab-football-club",
+          "clubName": "Al-Shabab Football Club",
           "from": 1978,
           "to": 1978,
           "apps": null,
@@ -50902,13 +51106,13 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-10-04",
+          "retrievedAt": "2027-01-02",
           "ref": "Moncef Khouini",
-          "confidence": "high",
+          "confidence": "low",
           "agreeing": [
-            "frwiki",
-            "wikidata"
-          ]
+            "frwiki"
+          ],
+          "confidenceNote": "one undated source"
         },
         "caps": {
           "source": "frwiki",
@@ -50979,15 +51183,6 @@
           "to": 2021,
           "apps": 57,
           "goals": 2,
-          "loan": false
-        },
-        {
-          "clubId": "benevento-calcio",
-          "clubName": "Benevento Calcio",
-          "from": 2021,
-          "to": 2021,
-          "apps": 0,
-          "goals": 0,
           "loan": false
         },
         {
@@ -51110,15 +51305,14 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
+          "retrievedAt": "2027-01-02",
           "asOf": "2026-12-13",
           "ref": "Montassar Talbi",
-          "confidence": "high",
+          "confidence": "medium",
           "agreeing": [
-            "enwiki",
-            "frwiki",
-            "wikidata"
-          ]
+            "frwiki"
+          ],
+          "confidenceNote": "one fresh source; the others are explained by their dates"
         },
         "caps": {
           "source": "frwiki",
@@ -51156,14 +51350,14 @@
         }
       },
       "fame": {
-        "score": 4.87,
+        "score": 4.75,
         "tier": "B",
         "views": {
-          "en": 24898,
-          "fr": 25099,
-          "ar": 3679
+          "en": 20858,
+          "fr": 19011,
+          "ar": 2395
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -51418,11 +51612,11 @@
         "score": 4.33,
         "tier": "C",
         "views": {
-          "en": 2804,
-          "fr": 6131,
-          "ar": 3086
+          "en": 2687,
+          "fr": 6002,
+          "ar": 3151
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -51648,14 +51842,14 @@
         }
       },
       "fame": {
-        "score": 4.3,
+        "score": 4.24,
         "tier": "C",
         "views": {
-          "en": 10236,
-          "fr": 4825,
-          "ar": 887
+          "en": 9321,
+          "fr": 3922,
+          "ar": 756
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -51931,14 +52125,14 @@
         }
       },
       "fame": {
-        "score": 3.83,
+        "score": 3.71,
         "tier": "C",
         "views": {
-          "en": 498,
-          "fr": 1477,
-          "ar": 1366
+          "en": 424,
+          "fr": 1244,
+          "ar": 959
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -52144,14 +52338,14 @@
         }
       },
       "fame": {
-        "score": 4.38,
+        "score": 4.33,
         "tier": "C",
         "views": {
-          "en": 4324,
-          "fr": 11367,
-          "ar": 862
+          "en": 4024,
+          "fr": 10014,
+          "ar": 727
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -52338,14 +52532,14 @@
         }
       },
       "fame": {
-        "score": 4.61,
+        "score": 4.62,
         "tier": "B",
         "views": {
-          "en": 26830,
-          "fr": 684,
-          "ar": 4331
+          "en": 27147,
+          "fr": 942,
+          "ar": 4449
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -52771,14 +52965,14 @@
         }
       },
       "fame": {
-        "score": 3.54,
+        "score": 3.53,
         "tier": "C",
         "views": {
-          "en": 333,
-          "fr": 1033,
+          "en": 295,
+          "fr": 1022,
           "ar": 517
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -53108,14 +53302,14 @@
         }
       },
       "fame": {
-        "score": 4.43,
+        "score": 4.38,
         "tier": "C",
         "views": {
-          "en": 12311,
-          "fr": 7100,
-          "ar": 1384
+          "en": 11582,
+          "fr": 5462,
+          "ar": 1409
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -53360,7 +53554,7 @@
       "clubId": "fc-arda",
       "caps": 3,
       "goals": 0,
-      "capsAsOf": "2026-12-12",
+      "capsAsOf": "2026-12-27",
       "history": [
         {
           "clubId": "etoile-sportive-du-sahel",
@@ -53421,7 +53615,7 @@
           "clubName": "FC Arda",
           "from": 2026,
           "to": null,
-          "apps": 7,
+          "apps": 6,
           "goals": 0,
           "loan": false
         }
@@ -53504,7 +53698,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-12",
+          "asOf": "2026-12-27",
           "ref": "Nabil Makni",
           "confidence": "medium",
           "agreeing": [
@@ -53514,8 +53708,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-12",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Nabil Makni",
           "confidence": "medium",
           "agreeing": [
@@ -53525,8 +53719,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-12",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Nabil Makni",
           "confidence": "medium",
           "agreeing": [
@@ -53537,7 +53731,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-12",
+          "asOf": "2026-12-27",
           "ref": "Nabil Makni",
           "confidence": "medium",
           "agreeing": [
@@ -53547,14 +53741,14 @@
         }
       },
       "fame": {
-        "score": 3.55,
+        "score": 3.52,
         "tier": "C",
         "views": {
-          "en": 1564,
-          "fr": 945,
-          "ar": 183
+          "en": 1402,
+          "fr": 906,
+          "ar": 171
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -53702,11 +53896,11 @@
         "score": 3.58,
         "tier": "C",
         "views": {
-          "en": 3590,
+          "en": 3621,
           "fr": 0,
-          "ar": 66
+          "ar": 74
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -53960,14 +54154,14 @@
         }
       },
       "fame": {
-        "score": 4.72,
+        "score": 4.62,
         "tier": "B",
         "views": {
-          "en": 7747,
-          "fr": 24216,
-          "ar": 2983
+          "en": 6195,
+          "fr": 18615,
+          "ar": 2520
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -54272,14 +54466,14 @@
         }
       },
       "fame": {
-        "score": 3.69,
+        "score": 3.64,
         "tier": "C",
         "views": {
-          "en": 1476,
-          "fr": 709,
-          "ar": 779
+          "en": 1372,
+          "fr": 658,
+          "ar": 667
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -54734,11 +54928,11 @@
         "score": 2.74,
         "tier": "D",
         "views": {
-          "en": 491,
+          "en": 490,
           "fr": 0,
           "ar": 19
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -54964,14 +55158,14 @@
         }
       },
       "fame": {
-        "score": 3.64,
+        "score": 3.63,
         "tier": "C",
         "views": {
-          "en": 1521,
-          "fr": 1057,
-          "ar": 407
+          "en": 1426,
+          "fr": 1056,
+          "ar": 410
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -55447,10 +55641,10 @@
         "tier": "D",
         "views": {
           "en": 0,
-          "fr": 381,
-          "ar": 138
+          "fr": 373,
+          "ar": 140
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -55698,14 +55892,14 @@
         }
       },
       "fame": {
-        "score": 3.13,
+        "score": 3.12,
         "tier": "C",
         "views": {
-          "en": 336,
-          "fr": 260,
-          "ar": 207
+          "en": 313,
+          "fr": 265,
+          "ar": 206
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -56061,14 +56255,14 @@
         }
       },
       "fame": {
-        "score": 2.51,
+        "score": 2.6,
         "tier": "D",
         "views": {
-          "en": 324,
+          "en": 396,
           "fr": 0,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -56090,7 +56284,7 @@
       "clubId": "pfc-ludogorets-1945",
       "caps": 9,
       "goals": 1,
-      "capsAsOf": "2026-12-08",
+      "capsAsOf": "2026-12-27",
       "history": [
         {
           "clubId": "arsenal-f-c",
@@ -56142,7 +56336,7 @@
           "clubName": "PFC Ludogorets 1945",
           "from": 2026,
           "to": null,
-          "apps": 3,
+          "apps": 4,
           "goals": 0,
           "loan": false
         }
@@ -56225,7 +56419,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-08",
+          "asOf": "2026-12-27",
           "ref": "Omar Rekik",
           "confidence": "high",
           "agreeing": [
@@ -56236,8 +56430,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-08",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Omar Rekik",
           "confidence": "medium",
           "agreeing": [
@@ -56247,8 +56441,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-08",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Omar Rekik",
           "confidence": "high",
           "agreeing": [
@@ -56260,7 +56454,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-08",
+          "asOf": "2026-12-27",
           "ref": "Omar Rekik",
           "confidence": "high",
           "agreeing": [
@@ -56273,11 +56467,11 @@
         "score": 5.05,
         "tier": "A",
         "views": {
-          "en": 68549,
-          "fr": 22558,
-          "ar": 3370
+          "en": 68576,
+          "fr": 22272,
+          "ar": 3327
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -56595,14 +56789,14 @@
         }
       },
       "fame": {
-        "score": 3.92,
+        "score": 3.74,
         "tier": "C",
         "views": {
-          "en": 4465,
-          "fr": 1433,
-          "ar": 563
+          "en": 4057,
+          "fr": 0,
+          "ar": 481
         },
-        "window": "202511-202610",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -56803,14 +56997,14 @@
         }
       },
       "fame": {
-        "score": 3.97,
+        "score": 4.01,
         "tier": "C",
         "views": {
-          "en": 3863,
-          "fr": 2843,
-          "ar": 425
+          "en": 3843,
+          "fr": 3185,
+          "ar": 541
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -57317,14 +57511,14 @@
         }
       },
       "fame": {
-        "score": 4.16,
+        "score": 4.02,
         "tier": "C",
         "views": {
-          "en": 3777,
-          "fr": 4639,
-          "ar": 1266
+          "en": 3070,
+          "fr": 3372,
+          "ar": 783
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -57396,7 +57590,7 @@
           "clubName": "Ghazl El Mahalla SC",
           "from": 2025,
           "to": null,
-          "apps": 57,
+          "apps": 58,
           "goals": 3,
           "loan": false
         }
@@ -57489,7 +57683,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-28",
           "ref": "Rached Arfaoui",
           "confidence": "high",
           "agreeing": [
@@ -57499,8 +57693,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-22",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-28",
           "ref": "Rached Arfaoui",
           "confidence": "medium",
           "agreeing": [
@@ -57532,14 +57726,14 @@
         }
       },
       "fame": {
-        "score": 3.22,
+        "score": 3.26,
         "tier": "C",
         "views": {
-          "en": 311,
-          "fr": 496,
-          "ar": 203
+          "en": 305,
+          "fr": 543,
+          "ar": 228
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -58123,14 +58317,14 @@
         }
       },
       "fame": {
-        "score": 3.42,
+        "score": 3.43,
         "tier": "C",
         "views": {
-          "en": 1441,
+          "en": 1463,
           "fr": 0,
-          "ar": 387
+          "ar": 417
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -58175,7 +58369,7 @@
           "clubName": "Espérance Sportive de Tunis",
           "from": 2026,
           "to": null,
-          "apps": 16,
+          "apps": 17,
           "goals": 1,
           "loan": false
         }
@@ -58268,7 +58462,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-22",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-26",
           "ref": "Raed Chikhaoui",
           "confidence": "high",
           "agreeing": [
@@ -58279,8 +58473,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-22",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-26",
           "ref": "Raed Chikhaoui",
           "confidence": "high",
           "agreeing": [
@@ -58312,14 +58506,14 @@
         }
       },
       "fame": {
-        "score": 4.17,
+        "score": 4.19,
         "tier": "C",
         "views": {
-          "en": 9967,
-          "fr": 458,
-          "ar": 1375
+          "en": 10112,
+          "fr": 733,
+          "ar": 1437
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -58447,22 +58641,22 @@
           "retrievedAt": "2026-10-04",
           "asOf": "2026-01-01",
           "ref": "Raed Fedaa",
-          "confidence": "medium",
+          "confidence": "low",
           "agreeing": [
             "frwiki"
           ],
-          "confidenceNote": "one fresh source; the others are explained by their dates"
+          "confidenceNote": "one source, as of 2026-01-01"
         },
         "history": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
           "asOf": "2026-01-01",
           "ref": "Raed Fedaa",
-          "confidence": "medium",
+          "confidence": "low",
           "agreeing": [
             "frwiki"
           ],
-          "confidenceNote": "one fresh source; the others are explained by their dates"
+          "confidenceNote": "one source, as of 2026-01-01"
         },
         "caps": {
           "source": "enwiki",
@@ -58490,14 +58684,14 @@
         }
       },
       "fame": {
-        "score": 3.46,
+        "score": 3.32,
         "tier": "C",
         "views": {
-          "en": 299,
-          "fr": 1033,
-          "ar": 351
+          "en": 248,
+          "fr": 738,
+          "ar": 237
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -58733,14 +58927,14 @@
         }
       },
       "fame": {
-        "score": 3.12,
+        "score": 3.1,
         "tier": "C",
         "views": {
-          "en": 230,
-          "fr": 661,
-          "ar": 35
+          "en": 223,
+          "fr": 622,
+          "ar": 36
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -58940,11 +59134,11 @@
         "score": 3.3,
         "tier": "C",
         "views": {
-          "en": 691,
-          "fr": 220,
-          "ar": 319
+          "en": 637,
+          "fr": 227,
+          "ar": 336
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -59100,14 +59294,14 @@
         }
       },
       "fame": {
-        "score": 3.7,
+        "score": 3.75,
         "tier": "C",
         "views": {
-          "en": 4107,
+          "en": 4480,
           "fr": 0,
-          "ar": 302
+          "ar": 387
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -59513,14 +59707,14 @@
         }
       },
       "fame": {
-        "score": 3.72,
+        "score": 3.66,
         "tier": "C",
         "views": {
-          "en": 1686,
-          "fr": 1287,
-          "ar": 527
+          "en": 1598,
+          "fr": 1096,
+          "ar": 459
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -59724,11 +59918,11 @@
         "score": 5.34,
         "tier": "A",
         "views": {
-          "en": 131336,
-          "fr": 37345,
-          "ar": 10667
+          "en": 129931,
+          "fr": 36996,
+          "ar": 10616
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -60093,11 +60287,11 @@
         "score": 4.8,
         "tier": "B",
         "views": {
-          "en": 47972,
-          "fr": 7216,
-          "ar": 1464
+          "en": 47761,
+          "fr": 7496,
+          "ar": 1509
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -60274,11 +60468,11 @@
         "score": 2.93,
         "tier": "D",
         "views": {
-          "en": 688,
+          "en": 673,
           "fr": 0,
-          "ar": 56
+          "ar": 62
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -60623,14 +60817,14 @@
         }
       },
       "fame": {
-        "score": 2.96,
+        "score": 2.95,
         "tier": "D",
         "views": {
-          "en": 207,
-          "fr": 415,
-          "ar": 26
+          "en": 210,
+          "fr": 409,
+          "ar": 25
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -61172,14 +61366,14 @@
         }
       },
       "fame": {
-        "score": 2.46,
+        "score": 2.48,
         "tier": "D",
         "views": {
-          "en": 167,
+          "en": 157,
           "fr": 0,
-          "ar": 41
+          "ar": 47
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -61733,14 +61927,14 @@
         }
       },
       "fame": {
-        "score": 4.27,
+        "score": 4.25,
         "tier": "C",
         "views": {
-          "en": 1817,
-          "fr": 4471,
-          "ar": 3383
+          "en": 1762,
+          "fr": 4289,
+          "ar": 3185
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -62203,14 +62397,14 @@
         }
       },
       "fame": {
-        "score": 2.82,
+        "score": 2.81,
         "tier": "D",
         "views": {
-          "en": 249,
-          "fr": 90,
-          "ar": 93
+          "en": 240,
+          "fr": 89,
+          "ar": 91
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -62255,7 +62449,7 @@
           "clubName": "Étoile Sportive du Sahel",
           "from": 2025,
           "to": null,
-          "apps": 28,
+          "apps": 38,
           "goals": 0,
           "loan": false
         }
@@ -62354,7 +62548,7 @@
         },
         "history": {
           "source": "enwiki",
-          "retrievedAt": "2026-10-04",
+          "retrievedAt": "2027-01-02",
           "ref": "Sabri Ben Hessen",
           "confidence": "low",
           "agreeing": [
@@ -62387,11 +62581,11 @@
         "score": 3.99,
         "tier": "C",
         "views": {
-          "en": 8144,
+          "en": 8260,
           "fr": 0,
-          "ar": 510
+          "ar": 527
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -62742,14 +62936,14 @@
         }
       },
       "fame": {
-        "score": 3.57,
+        "score": 3.66,
         "tier": "C",
         "views": {
           "en": 0,
-          "fr": 2459,
+          "fr": 3042,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -63154,14 +63348,14 @@
         }
       },
       "fame": {
-        "score": 4.41,
+        "score": 4.38,
         "tier": "C",
         "views": {
-          "en": 3678,
-          "fr": 12864,
-          "ar": 847
+          "en": 3546,
+          "fr": 11992,
+          "ar": 771
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -63374,14 +63568,14 @@
         }
       },
       "fame": {
-        "score": 3.29,
+        "score": 3.31,
         "tier": "C",
         "views": {
-          "en": 1522,
+          "en": 1626,
           "fr": 0,
-          "ar": 139
+          "ar": 141
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -63841,10 +64035,10 @@
         "tier": "C",
         "views": {
           "en": 0,
-          "fr": 586,
-          "ar": 95
+          "fr": 584,
+          "ar": 99
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -64018,14 +64212,14 @@
         }
       },
       "fame": {
-        "score": 3.56,
+        "score": 3.59,
         "tier": "C",
         "views": {
-          "en": 2763,
-          "fr": 327,
-          "ar": 114
+          "en": 3039,
+          "fr": 348,
+          "ar": 118
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -65020,14 +65214,14 @@
         }
       },
       "fame": {
-        "score": 3.93,
+        "score": 3.97,
         "tier": "C",
         "views": {
-          "en": 7257,
-          "fr": 1,
-          "ar": 406
+          "en": 7708,
+          "fr": 90,
+          "ar": 496
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -65047,7 +65241,7 @@
       "clubId": "cracovia",
       "caps": 26,
       "goals": 1,
-      "capsAsOf": "2026-12-13",
+      "capsAsOf": "2026-12-27",
       "history": [
         {
           "clubId": "fc-winterthur",
@@ -65108,7 +65302,7 @@
           "clubName": "Cracovia",
           "from": 2026,
           "to": null,
-          "apps": 11,
+          "apps": 12,
           "goals": 0,
           "loan": false
         }
@@ -65202,7 +65396,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-13",
+          "asOf": "2026-12-27",
           "ref": "Sayfallah Ltaief",
           "confidence": "high",
           "agreeing": [
@@ -65213,8 +65407,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-13",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Sayfallah Ltaief",
           "confidence": "high",
           "agreeing": [
@@ -65224,8 +65418,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-13",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Sayfallah Ltaief",
           "confidence": "high",
           "agreeing": [
@@ -65237,7 +65431,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-22",
-          "asOf": "2026-12-13",
+          "asOf": "2026-12-27",
           "ref": "Sayfallah Ltaief",
           "confidence": "high",
           "agreeing": [
@@ -65257,14 +65451,14 @@
         }
       },
       "fame": {
-        "score": 4.28,
+        "score": 4.24,
         "tier": "C",
         "views": {
-          "en": 7045,
-          "fr": 5296,
-          "ar": 1318
+          "en": 6699,
+          "fr": 4765,
+          "ar": 1199
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -65284,7 +65478,7 @@
       "clubId": "celtic-f-c",
       "caps": 17,
       "goals": 1,
-      "capsAsOf": "2026-12-20",
+      "capsAsOf": "2026-12-27",
       "history": [
         {
           "clubId": "tromsdalen-uil",
@@ -65345,7 +65539,7 @@
           "clubName": "Celtic F.C.",
           "from": 2025,
           "to": null,
-          "apps": 65,
+          "apps": 67,
           "goals": 6,
           "loan": false
         }
@@ -65428,7 +65622,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-20",
+          "asOf": "2026-12-27",
           "ref": "Sebastian Tounekti",
           "confidence": "high",
           "agreeing": [
@@ -65439,8 +65633,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-20",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Sebastian Tounekti",
           "confidence": "high",
           "agreeing": [
@@ -65450,8 +65644,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-20",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Sebastian Tounekti",
           "confidence": "medium",
           "agreeing": [
@@ -65462,7 +65656,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-20",
+          "asOf": "2026-12-27",
           "ref": "Sebastian Tounekti",
           "confidence": "medium",
           "agreeing": [
@@ -65472,14 +65666,14 @@
         }
       },
       "fame": {
-        "score": 5.34,
+        "score": 5.1,
         "tier": "A",
         "views": {
-          "en": 95293,
-          "fr": 55610,
-          "ar": 14171
+          "en": 81170,
+          "fr": 20450,
+          "ar": 4428
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -65681,14 +65875,14 @@
         }
       },
       "fame": {
-        "score": 2.51,
+        "score": 2.49,
         "tier": "D",
         "views": {
-          "en": 175,
+          "en": 162,
           "fr": 0,
           "ar": 48
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -65933,11 +66127,11 @@
         "score": 3.63,
         "tier": "C",
         "views": {
-          "en": 784,
-          "fr": 1516,
-          "ar": 394
+          "en": 762,
+          "fr": 1465,
+          "ar": 431
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -66178,14 +66372,14 @@
         }
       },
       "fame": {
-        "score": 3.19,
+        "score": 3.18,
         "tier": "C",
         "views": {
           "en": 0,
-          "fr": 536,
+          "fr": 514,
           "ar": 243
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -66359,14 +66553,14 @@
         }
       },
       "fame": {
-        "score": 3.24,
+        "score": 3.26,
         "tier": "C",
         "views": {
           "en": 0,
-          "fr": 527,
-          "ar": 321
+          "fr": 572,
+          "ar": 326
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -66386,7 +66580,7 @@
       "clubId": "hatta-club",
       "caps": 44,
       "goals": 11,
-      "capsAsOf": "2026-12-08",
+      "capsAsOf": "2026-12-27",
       "history": [
         {
           "clubId": "club-africain",
@@ -66465,7 +66659,7 @@
           "clubName": "Hatta Club",
           "from": 2026,
           "to": null,
-          "apps": 10,
+          "apps": 13,
           "goals": 1,
           "loan": false
         }
@@ -66558,7 +66752,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-08",
+          "asOf": "2026-12-27",
           "ref": "Seifeddine Jaziri",
           "confidence": "high",
           "agreeing": [
@@ -66568,8 +66762,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-08",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Seifeddine Jaziri",
           "confidence": "high",
           "agreeing": [
@@ -66579,8 +66773,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-08",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Seifeddine Jaziri",
           "confidence": "high",
           "agreeing": [
@@ -66592,7 +66786,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-08",
+          "asOf": "2026-12-27",
           "ref": "Seifeddine Jaziri",
           "confidence": "high",
           "agreeing": [
@@ -66602,14 +66796,14 @@
         }
       },
       "fame": {
-        "score": 4.75,
+        "score": 4.64,
         "tier": "B",
         "views": {
-          "en": 11114,
-          "fr": 9540,
-          "ar": 10105
+          "en": 8020,
+          "fr": 6743,
+          "ar": 8583
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -67335,14 +67529,14 @@
         }
       },
       "fame": {
-        "score": 2.63,
+        "score": 2.96,
         "tier": "D",
         "views": {
-          "en": 421,
+          "en": 917,
           "fr": 0,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -67548,14 +67742,14 @@
         }
       },
       "fame": {
-        "score": 3.09,
+        "score": 3.1,
         "tier": "C",
         "views": {
           "en": 0,
-          "fr": 285,
-          "ar": 267
+          "fr": 280,
+          "ar": 281
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -67763,14 +67957,14 @@
         }
       },
       "fame": {
-        "score": 3.14,
+        "score": 3.13,
         "tier": "C",
         "views": {
-          "en": 257,
-          "fr": 400,
-          "ar": 171
+          "en": 246,
+          "fr": 397,
+          "ar": 170
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -68368,14 +68562,14 @@
         }
       },
       "fame": {
-        "score": 4.43,
+        "score": 4.39,
         "tier": "C",
         "views": {
-          "en": 5096,
-          "fr": 8079,
-          "ar": 3220
+          "en": 4915,
+          "fr": 7430,
+          "ar": 2843
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -69451,10 +69645,10 @@
         "tier": "D",
         "views": {
           "en": 0,
-          "fr": 80,
+          "fr": 79,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -70032,7 +70226,7 @@
       "clubId": "etoile-sportive-du-sahel",
       "caps": 39,
       "goals": 0,
-      "capsAsOf": "2026-12-20",
+      "capsAsOf": "2026-12-27",
       "history": [
         {
           "clubId": "etoile-sportive-du-sahel",
@@ -70075,7 +70269,7 @@
           "clubName": "Étoile Sportive du Sahel",
           "from": 2026,
           "to": null,
-          "apps": 21,
+          "apps": 22,
           "goals": 0,
           "loan": false
         }
@@ -70158,7 +70352,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-20",
+          "asOf": "2026-12-27",
           "ref": "Wajdi Kechrida",
           "confidence": "high",
           "agreeing": [
@@ -70170,8 +70364,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-20",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Wajdi Kechrida",
           "confidence": "high",
           "agreeing": [
@@ -70182,8 +70376,8 @@
         },
         "caps": {
           "source": "frwiki",
-          "retrievedAt": "2026-12-25",
-          "asOf": "2026-12-20",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Wajdi Kechrida",
           "confidence": "medium",
           "agreeing": [
@@ -70194,7 +70388,7 @@
         "goals": {
           "source": "frwiki",
           "retrievedAt": "2026-10-04",
-          "asOf": "2026-12-20",
+          "asOf": "2026-12-27",
           "ref": "Wajdi Kechrida",
           "confidence": "high",
           "agreeing": [
@@ -70204,14 +70398,14 @@
         }
       },
       "fame": {
-        "score": 4.08,
+        "score": 4.03,
         "tier": "C",
         "views": {
-          "en": 1886,
-          "fr": 4616,
-          "ar": 1034
+          "en": 1736,
+          "fr": 4168,
+          "ar": 890
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -70451,11 +70645,11 @@
         "score": 3.84,
         "tier": "C",
         "views": {
-          "en": 2557,
+          "en": 2483,
           "fr": 1773,
-          "ar": 576
+          "ar": 575
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -70654,14 +70848,14 @@
         }
       },
       "fame": {
-        "score": 3.1,
+        "score": 3.06,
         "tier": "C",
         "views": {
-          "en": 607,
-          "fr": 247,
+          "en": 513,
+          "fr": 239,
           "ar": 90
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -71071,14 +71265,14 @@
         }
       },
       "fame": {
-        "score": 5.31,
+        "score": 5.12,
         "tier": "A",
         "views": {
-          "en": 80623,
-          "fr": 62484,
-          "ar": 9603
+          "en": 67962,
+          "fr": 32772,
+          "ar": 5218
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -71114,8 +71308,8 @@
           "clubName": "Brighton & Hove Albion F.C.",
           "from": 2023,
           "to": null,
-          "apps": 82,
-          "goals": 6,
+          "apps": 101,
+          "goals": 11,
           "loan": false
         },
         {
@@ -71226,7 +71420,7 @@
         "clubId": {
           "source": "frwiki",
           "retrievedAt": "2026-10-31",
-          "asOf": "2026-10-06",
+          "asOf": "2026-12-27",
           "ref": "Yasin Ayari",
           "confidence": "high",
           "agreeing": [
@@ -71237,8 +71431,8 @@
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-10-31",
-          "asOf": "2026-10-06",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-27",
           "ref": "Yasin Ayari",
           "confidence": "high",
           "agreeing": [
@@ -71283,14 +71477,14 @@
         }
       },
       "fame": {
-        "score": 6.11,
+        "score": 6.12,
         "tier": "A",
         "views": {
-          "en": 823471,
-          "fr": 171405,
-          "ar": 73811
+          "en": 831800,
+          "fr": 170990,
+          "ar": 73805
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -71680,14 +71874,14 @@
         }
       },
       "fame": {
-        "score": 2.64,
+        "score": 2.79,
         "tier": "D",
         "views": {
           "en": 0,
-          "fr": 290,
+          "fr": 415,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -71704,7 +71898,7 @@
       "birthPlace": "Tataouine",
       "birthCountry": "TN",
       "governorate": "tataouine",
-      "clubId": "shabaab-al-jabal",
+      "clubId": "co-medenine",
       "caps": 0,
       "goals": 0,
       "capsAsOf": null,
@@ -71758,9 +71952,27 @@
           "clubId": "shabaab-al-jabal",
           "clubName": "Shabaab al Jabal",
           "from": 2021,
-          "to": null,
+          "to": 2022,
           "apps": 0,
           "goals": 0,
+          "loan": false
+        },
+        {
+          "clubId": null,
+          "clubName": "Rogba Tataouine",
+          "from": 2022,
+          "to": 2025,
+          "apps": null,
+          "goals": null,
+          "loan": false
+        },
+        {
+          "clubId": "co-medenine",
+          "clubName": "CO Médenine",
+          "from": 2025,
+          "to": null,
+          "apps": null,
+          "goals": null,
           "loan": false
         }
       ],
@@ -71847,25 +72059,25 @@
         },
         "clubId": {
           "source": "frwiki",
-          "retrievedAt": "2026-10-04",
-          "asOf": "2021-12-28",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-29",
           "ref": "Yassine Boufalgha",
-          "confidence": "low",
+          "confidence": "medium",
           "agreeing": [
             "frwiki"
           ],
-          "confidenceNote": "one source, as of 2021-12-28"
+          "confidenceNote": "one fresh source"
         },
         "history": {
           "source": "frwiki",
-          "retrievedAt": "2026-10-04",
-          "asOf": "2021-12-28",
+          "retrievedAt": "2027-01-02",
+          "asOf": "2026-12-29",
           "ref": "Yassine Boufalgha",
-          "confidence": "low",
+          "confidence": "medium",
           "agreeing": [
             "frwiki"
           ],
-          "confidenceNote": "one source, as of 2021-12-28"
+          "confidenceNote": "one fresh source"
         },
         "caps": {
           "source": "frwiki",
@@ -71889,14 +72101,14 @@
         }
       },
       "fame": {
-        "score": 2.62,
+        "score": 2.61,
         "tier": "D",
         "views": {
           "en": 0,
-          "fr": 135,
-          "ar": 70
+          "fr": 137,
+          "ar": 67
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -72097,11 +72309,11 @@
         "score": 3.56,
         "tier": "C",
         "views": {
-          "en": 610,
-          "fr": 1188,
-          "ar": 420
+          "en": 587,
+          "fr": 1171,
+          "ar": 415
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -72562,14 +72774,14 @@
         }
       },
       "fame": {
-        "score": 4.78,
+        "score": 4.71,
         "tier": "B",
         "views": {
-          "en": 14023,
-          "fr": 18554,
-          "ar": 6154
+          "en": 11544,
+          "fr": 16282,
+          "ar": 5271
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -72787,14 +72999,14 @@
         }
       },
       "fame": {
-        "score": 3.48,
+        "score": 3.46,
         "tier": "C",
         "views": {
-          "en": 1252,
+          "en": 1198,
           "fr": 0,
-          "ar": 583
+          "ar": 565
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -72997,14 +73209,14 @@
         }
       },
       "fame": {
-        "score": 2.44,
+        "score": 2.42,
         "tier": "D",
         "views": {
           "en": 0,
-          "fr": 182,
+          "fr": 175,
           "ar": 0
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -73391,14 +73603,14 @@
         }
       },
       "fame": {
-        "score": 3.71,
+        "score": 3.68,
         "tier": "C",
         "views": {
-          "en": 3976,
+          "en": 3473,
           "fr": 0,
-          "ar": 390
+          "ar": 423
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -73606,14 +73818,14 @@
         }
       },
       "fame": {
-        "score": 2.92,
+        "score": 2.9,
         "tier": "D",
         "views": {
-          "en": 338,
+          "en": 315,
           "fr": 0,
-          "ar": 165
+          "ar": 159
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -73788,14 +74000,14 @@
         }
       },
       "fame": {
-        "score": 3.11,
+        "score": 3.54,
         "tier": "C",
         "views": {
-          "en": 982,
+          "en": 1783,
           "fr": 0,
-          "ar": 97
+          "ar": 572
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -74015,14 +74227,14 @@
         }
       },
       "fame": {
-        "score": 3.21,
+        "score": 3.2,
         "tier": "C",
         "views": {
-          "en": 1238,
+          "en": 1239,
           "fr": 0,
-          "ar": 131
+          "ar": 120
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -74520,14 +74732,14 @@
         }
       },
       "fame": {
-        "score": 2.86,
+        "score": 2.89,
         "tier": "D",
         "views": {
-          "en": 450,
+          "en": 473,
           "fr": 0,
-          "ar": 91
+          "ar": 100
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -74697,14 +74909,14 @@
         }
       },
       "fame": {
-        "score": 2.97,
+        "score": 2.98,
         "tier": "D",
         "views": {
-          "en": 366,
-          "fr": 236,
-          "ar": 72
+          "en": 368,
+          "fr": 239,
+          "ar": 76
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -74959,14 +75171,14 @@
         }
       },
       "fame": {
-        "score": 3.23,
+        "score": 3.22,
         "tier": "C",
         "views": {
-          "en": 243,
-          "fr": 486,
-          "ar": 239
+          "en": 232,
+          "fr": 478,
+          "ar": 236
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -75215,14 +75427,14 @@
         }
       },
       "fame": {
-        "score": 3.18,
+        "score": 3.17,
         "tier": "C",
         "views": {
-          "en": 230,
-          "fr": 419,
+          "en": 222,
+          "fr": 396,
           "ar": 218
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -75405,14 +75617,14 @@
         }
       },
       "fame": {
-        "score": 3.26,
+        "score": 3.27,
         "tier": "C",
         "views": {
-          "en": 1610,
+          "en": 1637,
           "fr": 0,
-          "ar": 66
+          "ar": 74
         },
-        "window": "202512-202611",
+        "window": "202601-202612",
         "localStar": false
       }
     },
@@ -77173,6 +77385,17 @@
       "ligue1": false
     },
     {
+      "id": "anzio",
+      "wikidataId": "Q241717",
+      "nameLatin": "Anzio",
+      "nameArabic": "أنسيو",
+      "nameFrench": "Anzio",
+      "country": "IT",
+      "confederation": "UEFA",
+      "leagueWikidataId": null,
+      "ligue1": false
+    },
+    {
       "id": "apoel-f-c",
       "wikidataId": "Q131378",
       "nameLatin": "APOEL F.C.",
@@ -77577,17 +77800,6 @@
       "country": "CN",
       "confederation": "AFC",
       "leagueWikidataId": "Q209318",
-      "ligue1": false
-    },
-    {
-      "id": "benevento-calcio",
-      "wikidataId": "Q652516",
-      "nameLatin": "Benevento Calcio",
-      "nameArabic": "نادي بينيفينتو",
-      "nameFrench": "Bénévent Calcio",
-      "country": "IT",
-      "confederation": "UEFA",
-      "leagueWikidataId": "Q194052",
       "ligue1": false
     },
     {
@@ -83794,6 +84006,11 @@
       "detail": "born in Tunisia, town unknown"
     },
     {
+      "subject": "Q140639948",
+      "kind": "birthplace-country-only",
+      "detail": "born in Tunisia, town unknown"
+    },
+    {
       "subject": "Q141131522",
       "kind": "birthplace-country-only",
       "detail": "born in Tunisia, town unknown"
@@ -83914,14 +84131,9 @@
       "detail": "frwiki as of 2026-04-02; Tunisia has played 9 matches since"
     },
     {
-      "subject": "Q130241890",
-      "kind": "caps-maybe-stale",
-      "detail": "frwiki as of 2026-07-31; Tunisia has played 4 matches since"
-    },
-    {
       "subject": "Q13418128",
       "kind": "caps-maybe-stale",
-      "detail": "frwiki as of 2025-12-25; Tunisia has played 14 matches since"
+      "detail": "frwiki as of 2025-12-30; Tunisia has played 12 matches since"
     },
     {
       "subject": "Q18002271",
@@ -83961,7 +84173,7 @@
     {
       "subject": "Q108653548",
       "kind": "caps-newer-but-lower",
-      "detail": "frwiki 11 (2026-12-22) < enwiki-national 12 (2026-11-17)"
+      "detail": "frwiki 11 (2026-12-26) < enwiki-national 12 (2026-11-17)"
     },
     {
       "subject": "Q198291",
@@ -84051,7 +84263,7 @@
     {
       "subject": "Q100252023",
       "kind": "club-not-on-squad-list",
-      "detail": "enwiki-squad Club Africain (2026-09-27) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
+      "detail": "enwiki-squad Club Africain (2026-12-26) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
     },
     {
       "subject": "Q100626510",
@@ -84136,7 +84348,7 @@
     {
       "subject": "Q16635642",
       "kind": "club-not-on-squad-list",
-      "detail": "enwiki-squad Club Africain (2026-09-27) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
+      "detail": "enwiki-squad Club Africain (2026-12-26) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
     },
     {
       "subject": "Q16664913",
@@ -84151,7 +84363,7 @@
     {
       "subject": "Q19956607",
       "kind": "club-not-on-squad-list",
-      "detail": "enwiki-squad Club Africain (2026-09-27) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
+      "detail": "enwiki-squad Club Africain (2026-12-26) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
     },
     {
       "subject": "Q20127327",
@@ -84186,7 +84398,7 @@
     {
       "subject": "Q3126597",
       "kind": "club-not-on-squad-list",
-      "detail": "enwiki-squad Club Africain (2026-09-27) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
+      "detail": "enwiki-squad Club Africain (2026-12-26) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
     },
     {
       "subject": "Q3126608",
@@ -84196,7 +84408,7 @@
     {
       "subject": "Q3304526",
       "kind": "club-not-on-squad-list",
-      "detail": "enwiki-squad Club Africain (2026-09-27) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
+      "detail": "enwiki-squad Club Africain (2026-12-26) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
     },
     {
       "subject": "Q46019586",
@@ -84211,7 +84423,7 @@
     {
       "subject": "Q599802",
       "kind": "club-not-on-squad-list",
-      "detail": "enwiki-squad Club Africain (2026-09-27) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
+      "detail": "enwiki-squad Club Africain (2026-12-26) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
     },
     {
       "subject": "Q61342214",
@@ -84414,11 +84626,6 @@
       "detail": "frwiki Olympique Alès (2026-06-21) vs enwiki Stade Tunisien (undated)"
     },
     {
-      "subject": "Q723767",
-      "kind": "club-sources-disagree",
-      "detail": "frwiki A.S.D. Albalonga (2026-12-20) vs enwiki Anzio (undated)"
-    },
-    {
       "subject": "Q90820356",
       "kind": "club-sources-disagree",
       "detail": "frwiki ES Hammam-Sousse (2026-08-30) vs enwiki Étoile Sportive du Sahel (undated)"
@@ -84502,6 +84709,11 @@
       "subject": "Q65127449",
       "kind": "club-unresolved",
       "detail": "frwiki: Al-Butnan FC"
+    },
+    {
+      "subject": "Q723767",
+      "kind": "club-unresolved",
+      "detail": "frwiki: Atletico Ardea"
     },
     {
       "subject": "Q1342632",
@@ -84721,7 +84933,7 @@
     {
       "subject": "Q140639948",
       "kind": "governorate-unresolved",
-      "detail": "no birthplace"
+      "detail": "Tunisia"
     },
     {
       "subject": "Q141130531",
@@ -84737,11 +84949,6 @@
       "subject": "Q141131522",
       "kind": "governorate-unresolved",
       "detail": "Tunisia"
-    },
-    {
-      "subject": "Q141159171",
-      "kind": "governorate-unresolved",
-      "detail": "no birthplace"
     },
     {
       "subject": "Q141391810",
@@ -85496,7 +85703,7 @@
         {
           "subject": "Q582815",
           "kind": "club-not-on-squad-list",
-          "detail": "enwiki-squad Club Africain (2026-09-27) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
+          "detail": "enwiki-squad Club Africain (2026-12-26) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
         },
         {
           "subject": "Q582815",
@@ -85975,7 +86182,7 @@
         {
           "subject": "Q2632796",
           "kind": "club-not-on-squad-list",
-          "detail": "enwiki-squad Club Africain (2026-09-27) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
+          "detail": "enwiki-squad Club Africain (2026-12-26) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
         },
         {
           "subject": "Q2632796",
@@ -86645,7 +86852,7 @@
         {
           "subject": "Q3041292",
           "kind": "club-not-on-squad-list",
-          "detail": "enwiki-squad Club Africain (2026-09-27) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
+          "detail": "enwiki-squad Club Africain (2026-12-26) and frwiki-squad Club africain (football) (2026-07-01) does not list him at Club Africain"
         },
         {
           "subject": "Q3041292",
